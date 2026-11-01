@@ -1,0 +1,15 @@
+{
+  "name": "earth_ember_v1",
+  "version": 1,
+  "palette": ["#282E2E", "#303028", "#877257", "#AFA07F", "#574034", "#A17F62", "#EAD5BE", "#E56800", "#A60000"],
+  "background": "#EAD5BE",
+  "foreground": "#282E2E",
+  "grid": "#AFA07F",
+  "series": ["#282E2E", "#E56800", "#A60000", "#877257", "#574034", "#A17F62", "#303028", "#AFA07F"],
+  "method_colors": {
+    "original": "#282E2E", "retrain": "#303028", "dispersion": "#877257",
+    "hard_dispersion": "#574034", "random": "#A17F62", "uniform": "#AFA07F",
+    "count_only": "#574034", "damage_only": "#A60000", "damage_count": "#E56800",
+    "adaptive_weighting": "#303028", "shuffled_damage": "#877257"
+  }
+}

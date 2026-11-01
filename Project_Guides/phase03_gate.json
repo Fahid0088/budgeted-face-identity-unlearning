@@ -1,0 +1,37 @@
+{
+  "phase": 3,
+  "client_date": "2026-10-20",
+  "status": "complete_base_adaptation_with_fidelity_limits",
+  "exact_author_numeric_reproduction": false,
+  "methods": [
+    "Original",
+    "GA",
+    "RL",
+    "Disp",
+    "HardDisp"
+  ],
+  "tests_passed": 73,
+  "scientific_source_hashes_unchanged": true,
+  "main_runs": 15,
+  "pilot_runs": 5,
+  "independent_target_requests": 3,
+  "original_seeds_used": [
+    42
+  ],
+  "actual_cuda_forward_backward": true,
+  "paired_provenance_verified": true,
+  "checkpoint_reload_max_abs_diff": 0.0,
+  "bn_head_policy_verified": true,
+  "test_release_frozen_before_test": true,
+  "test_release_sha256": "8c5a44451430c4e323989c1ecb09b299387b8319e0dbf7ec8eb836dc16ebb3f5",
+  "dependency_lock_verified": true,
+  "investigated_discrepancies": [
+    "GA global collapse",
+    "low-count train/heldout gap",
+    "near-tie FP32 sensitivity"
+  ],
+  "contribution_experiments_run": false,
+  "analysis_run": "Runs/base_analysis/20261020T111545284662Z_phase03_analysis_5b2fdc",
+  "final_checks": "Logs/phase03/20261020T115007564719Z_final_checks/summary.json",
+  "next_phase": 4
+}

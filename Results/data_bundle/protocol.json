@@ -1,0 +1,78 @@
+{
+  "config": {
+    "balanced_train_per_identity": 8,
+    "candidates_per_identity": 24,
+    "classification": "reduced_compute_adaptation",
+    "dataset": "CelebA original aligned/cropped JPEG",
+    "forget_counts": [
+      1,
+      5
+    ],
+    "gallery": "all held-out images, leave one out, forgotten positives retained",
+    "groups": [
+      {
+        "group": "high",
+        "identities": 50,
+        "train": 16
+      },
+      {
+        "group": "medium",
+        "identities": 30,
+        "train": 8
+      },
+      {
+        "group": "low",
+        "identities": 20,
+        "train": 4
+      }
+    ],
+    "identities": 100,
+    "near_duplicate_rule": {
+      "ahash_max_distance": 2,
+      "dhash_max_distance": 2,
+      "name": "dhash64_and_ahash64"
+    },
+    "protocol_version": "celeba100-v1",
+    "requests_per_group_and_k": 3,
+    "seeds": {
+      "requests": 42002,
+      "selection": 42003,
+      "split": 42001
+    },
+    "similarity_chunk_size": 128,
+    "test_per_identity": 4,
+    "tie_breaking": "stable gallery manifest order",
+    "training_seeds": [
+      42,
+      123,
+      2026
+    ],
+    "validation_per_identity": 4
+  },
+  "evaluation": {
+    "ap_denominator": "all eligible positives",
+    "forgotten_gallery_positives": "retained",
+    "gallery": "all 400 held-outs",
+    "macro_unit": "identity",
+    "positives_per_query_after_self_exclusion": 3,
+    "self_exclusion": "image_id",
+    "similarity": "exact normalized cosine",
+    "tie_breaking": "stable gallery manifest order",
+    "validation_and_test_separate": true
+  },
+  "source": {
+    "config_sha256": "f1e5496d1c124bc4ea55b8b17a1438753d32bd4b2db1ef606b0bbd2b5c98b3c0",
+    "dataset_version": "CelebA official original aligned/cropped JPEG release; publisher revision unspecified",
+    "decoded_images": 202599,
+    "duplicate_rule": {
+      "ahash_max_distance": 2,
+      "dhash_max_distance": 2,
+      "name": "dhash64_and_ahash64"
+    },
+    "eligible_images": 200080,
+    "inventory_sha256": "6ca4aa8b0c88a2d5db5a64e74d7b1a59b3fa68318c4d27947978b82d60f0db86",
+    "labels_sha256": "c6143857c3e2630ac2da9f782e9c1232e5e59be993a9d44e8a7916c78a6158c0",
+    "provenance_sha256": "d132868cffb4e2eba1082b4dbfbcb6de9a06d931bc184f31e07e9b01e7563eed"
+  },
+  "split_sha256": "8b68c45c3ae748e1a1fc6d7ff7892b83e1acc33808385ae8b105c2fbd6e2384c"
+}

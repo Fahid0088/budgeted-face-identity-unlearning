@@ -1,0 +1,35 @@
+﻿# Fair comparison protocol: Phase 4
+
+Client date 2026-10-23. Classification: reduced-compute protected baseline adaptation, not a reproduction of author tables or the proposed allocator. Fixed FaceNet/VGGFace2 original seed42, 512D/160px, immutable CelebA100 imbalance/splits/requests from Phases1-3. No Phase4 test-image evaluation or tuning. All reported search endpoints are validation results and are not unbiased final test estimates.
+
+## Access and optimization
+
+B is the union of unique retained TRAINING image IDs used by verification, probes, scoring, original target caching and updates. The guarded dataset charges the ledger before reading any selected raw file. Never construct/hash/decode the whole retained pool for a finite-budget method. Only actual imbalanced training images are eligible; unused candidate-pool images and held-outs are excluded. Metadata-only allocation does not read face pixels. Repeated views add exposures and time but not unique IDs. Validation/test access is separately reported.
+
+For K1, R=99 and B2R/3R/4R=198/297/396. All constrained selectors include the identical one-per-identity probe IDs from a request-derived selection seed. Random distributes extra slots over remaining images; uniform distributes over identities; count-only uses inverse sqrt(actual training count), caps and redistribution. Lu-inspired weighting uses EXACT uniform selected IDs/order/sampler. Actual per-identity allocation, realized update exposures and realized class weights are saved. Image-uniform sampling induces identity mass allocation_i/B; this is an inherent effect of allocation, not hidden equal-class sampling.
+
+All shared-pilot runs are charged500 total updates:20unprotected HardDisp from Original plus480protected updates. Shared pilots include CPU model,optimizer,scaler,RNG and stateless sampler state; repeated procedures reuse them only with the same key, with their20updates charged to each method. Report actual shared computation separately from standalone charges. Final endpoint checkpoints are model/RNG/policy snapshots, NOT full mid-run optimizer-resume checkpoints; deterministic reruns begin at the full shared pilot. No extra large reference model is held on GPU.
+
+Save pilot; load Original into the SAME GPU model; cache normalized retained targets for selected IDs only, for canonical/flipped views; restore full pilot; train. Current and target views must match. Loss is HardDisp + gamma times image-mean squared L2 distance of normalized embeddings, summed over512coordinates. Targets are static Original values, never post-pilot values. SGD1e-4,momentum0.9,wd0.0005,constantLR,AMP1024initialscale. Classifier fixed; BN buffers fixed but affine trainable; dropout disabled. Frozen-state hashes and reference hashes are asserted.
+
+## Selection and matching, frozen before endpoint search
+
+Fixed endpoint500, all declared validation trajectories retained; no favorable-step selection. Initial gamma grid[0.1,1.0] equally for random/uniform/count/Lu within every request/budget cell. If any method lacks a feasible endpoint after the entire cell grid finishes, use the predeclared smaller-positive-gamma fallback for ALL four methods in that cell. Never relax tolerances. Canonical grid/history: Project_Core/configs/protected_gamma_grid.json plus immutable fallback plans; Project_Guides/phase04_gamma_grid.json is a provenance mirror.
+
+Feasible protection: forgotten validation mAP <= paired no-repair500 mAP+0.05; Rank1 <= no-repair+0.25; compactness <= no-repair+0.10. The Rank1 tolerance is one of four forgotten queries. These are coarse engineering margins, not complete forgetting criteria. Select highest retained macro mAP among feasible candidates, tie lower gamma. Preserve all infeasible candidates, including ones with attractive retention. Equal effort is within each cell; cells receiving an additional candidate are explicitly recorded.
+
+A retention superiority comparison between selected policies is permitted ONLY when their absolute forgotten mAP difference<=0.05, Rank1 difference<=0.25 and compactness difference<=0.10. A one-sided constraint against no-repair does not by itself make two policies mutually matched. Unmatched pairs remain visible and cannot support allocation superiority claims. Fixed-gamma tables separately isolate allocation among unit-weight methods and weighting between identical uniform/Lu image sets; tuned gamma comparisons are not described as pure weighting/selection ablations.
+
+## References and practical controls
+
+No-repair uses zero retained images and500unprotected updates. Full-retain is a fixed-gamma diagnostic outside the finite-budget league; more available images plus image-uniform sampling also changes identity exposure, so it is not a guaranteed upper bound. Retraining is not performed in this phase; later retraining must use legitimate retained training data and is not a required zero-retrieval target.
+
+Operational no-pilot uniform starts directly from Original and performs500protected updates, with no shared-pilot lookup or hidden20updates. The initial dependency bug was caught and corrected BEFORE any no-pilot control executed; prior source archived and82tests pass. Both gamma0.1/1 controls are reported, outside the shared-pilot allocation league. They retain common coverage/probe/evaluation diagnostics, so recorded whole-procedure wall time is not a claim of minimum deployment latency. Record actual child-process time, training time, cache/switch time and shared-pilot charges separately. Runtime varies substantially with execution conditions; no causal speed ranking follows from this sequential queue.
+
+## Scope and claims
+
+B3R runs use three fixed high/medium/low deletion requests from one original seed. B2R/B4R cover the preselected medium-count request only. Request points are not three training seeds; retained identity/query sets overlap heavily. No confidence interval or robust method ranking is claimed. Low-count deletion already has incomplete unprotected held-out suppression; matching it does not imply successful deletion. Retained-image protection can rebuild forgotten clusters and such outcomes must be rejected by the matching rule.
+
+Lu provenance: local CVPR2026 PDF, Eqs5-8 onPDF4/p39406; Section5.2 PDF8/p39410 DOES include VGGFace2 face unlearning, supporting the proposal. The earlier contrary audit note is corrected/archived. Our comparator substitutes normalized-distance retention, scales simplex weights byR, fixes local policyLR0.1/tau1 and omits Lu multi-stage Eqs9-13. It is explicitly a Lu-inspired component adaptation, not Lu reproduction or a new face-weighting contribution. See lu_weighting_adaptation.md and phase04_source_audit.json.
+
+The proposed damage allocator is not executed here. Phase4 probe tables contain embedding drift for diagnostics, not the future CE damage score. Phase5 must measure signed/clamped frozen-head CE changes and validate them against held-out VALIDATION retrieval decline under the same access ledger. Unknown pretraining-person overlap prevents certified-removal/privacy claims. Raw faces remain local.

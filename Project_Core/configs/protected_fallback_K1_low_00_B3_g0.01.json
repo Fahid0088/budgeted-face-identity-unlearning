@@ -1,0 +1,47 @@
+{
+  "classification": "validation-only equal-effort gamma fallback",
+  "config": "Project_Core/configs/protected_main.json",
+  "config_sha256": "b05f95ce5a52d9ddfaa973a02380a94f875d5f732fe111e64bb7ce5c3747d7ff",
+  "entries": [
+    {
+      "request_id": "K1_low_00",
+      "method": "random",
+      "budget_multiple": 3,
+      "gamma": 0.01,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "uniform",
+      "budget_multiple": 3,
+      "gamma": 0.01,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "count_only",
+      "budget_multiple": 3,
+      "gamma": 0.01,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "lu_weighted",
+      "budget_multiple": 3,
+      "gamma": 0.01,
+      "protocol": "shared_pilot"
+    }
+  ],
+  "wall_budget_seconds": 1200,
+  "disk_reserve_gib": 3,
+  "justification": "One or more methods have no feasible endpoint under frozen forgetting criteria; predeclared smaller-gamma fallback for ALL methods in this cell, no test access",
+  "previous_grid": [
+    0.1,
+    1.0
+  ],
+  "new_grid": [
+    0.01,
+    0.1,
+    1.0
+  ]
+}

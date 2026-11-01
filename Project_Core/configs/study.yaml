@@ -1,0 +1,23 @@
+profile: contribution_draft_not_locked
+identities: 100
+split_seed: 42001  # Phase1: separate from training seeds; see data_protocol.json.
+request_seed: 42002
+selection_seed: 42003
+train_groups:
+  - {identities: 50, images_per_identity: 16, group: high}
+  - {identities: 30, images_per_identity: 8, group: medium}
+  - {identities: 20, images_per_identity: 4, group: low}
+validation_per_identity: 4
+test_per_identity: 4
+balanced_train_per_identity: 8
+minimum_unique_images_per_identity: 24
+budgets_per_retained_identity: [2, 3, 4]
+forget_counts: [1, 5]
+training_seeds: [42, 123, 2026]
+pilot_steps: 20
+total_update_steps: 500
+allocation:
+  count_exponent: 0.5
+  damage_floor: 0.000001
+  formula: (max(0, loss_after - loss_before) + damage_floor) / n_train**count_exponent
+# Epsilon and all protocol decisions require validation-only selection before test evaluation.

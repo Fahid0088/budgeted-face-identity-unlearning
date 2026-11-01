@@ -1,0 +1,146 @@
+{
+  "version": "phase03-fixed-source-endpoints-v1",
+  "classification": "base_adaptation",
+  "frozen_before_test": true,
+  "config_path": "Project_Core/configs/base_main.json",
+  "config_sha256": "7d683f21d5928819e1cefa1eddb9712a79e733a70820c3a62b72c26c8fd7ea43",
+  "checkpoint_policy": "all fixed source endpoints; no validation selection",
+  "test_feedback_used": false,
+  "entries": [
+    {
+      "request_id": "K1_high_00",
+      "method": "Original",
+      "source_run": "Runs\\base_adaptation\\20261020T094721347204Z_main_source_endpoints_K1_high_00_Original_db5640",
+      "checkpoint": "Runs\\original_model\\20261019T172523794887Z_cosface_seed42_c38f1a\\checkpoints\\epoch_011_step_000770.pt",
+      "checkpoint_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391",
+      "steps": 0,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_high_00",
+      "method": "GA",
+      "source_run": "Runs\\base_adaptation\\20261020T094726236162Z_main_source_endpoints_K1_high_00_GA_eb8ea7",
+      "checkpoint": "Runs\\base_adaptation\\20261020T094726236162Z_main_source_endpoints_K1_high_00_GA_eb8ea7\\checkpoints\\final.pt",
+      "checkpoint_sha256": "4f9bd4b48e22c3a81e527308b1d9aaec8fdcf54938a5dffe73fc781f8db5ebf3",
+      "steps": 50,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_high_00",
+      "method": "RL",
+      "source_run": "Runs\\base_adaptation\\20261020T094738009492Z_main_source_endpoints_K1_high_00_RL_a11499",
+      "checkpoint": "Runs\\base_adaptation\\20261020T094738009492Z_main_source_endpoints_K1_high_00_RL_a11499\\checkpoints\\final.pt",
+      "checkpoint_sha256": "e22b0b710c3d10be944a053f726baeb0ae467602a294052d712bc6dfd6b4e273",
+      "steps": 25,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_high_00",
+      "method": "Disp",
+      "source_run": "Runs\\base_adaptation\\20261020T094750135690Z_main_source_endpoints_K1_high_00_Disp_0c5b44",
+      "checkpoint": "Runs\\base_adaptation\\20261020T094750135690Z_main_source_endpoints_K1_high_00_Disp_0c5b44\\checkpoints\\final.pt",
+      "checkpoint_sha256": "05193b5af9c227358a638da8785de0eff9684a52fc8c71ed86568f51db5fbe3b",
+      "steps": 1000,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_high_00",
+      "method": "HardDisp",
+      "source_run": "Runs\\base_adaptation\\20261020T095006038650Z_main_source_endpoints_K1_high_00_HardDisp_b32403",
+      "checkpoint": "Runs\\base_adaptation\\20261020T095006038650Z_main_source_endpoints_K1_high_00_HardDisp_b32403\\checkpoints\\final.pt",
+      "checkpoint_sha256": "b9fcd0b48d97efe2ddb50ba35b6d40776e5e714cff9daf1b4d4927dd5e96d274",
+      "steps": 1000,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "Original",
+      "source_run": "Runs\\base_adaptation\\20261020T095133664320Z_main_source_endpoints_K1_medium_00_Original_fa16f3",
+      "checkpoint": "Runs\\original_model\\20261019T172523794887Z_cosface_seed42_c38f1a\\checkpoints\\epoch_011_step_000770.pt",
+      "checkpoint_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391",
+      "steps": 0,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "GA",
+      "source_run": "Runs\\base_adaptation\\20261020T095138783870Z_main_source_endpoints_K1_medium_00_GA_b552a0",
+      "checkpoint": "Runs\\base_adaptation\\20261020T095138783870Z_main_source_endpoints_K1_medium_00_GA_b552a0\\checkpoints\\final.pt",
+      "checkpoint_sha256": "f62f27d182d17f545814203b517b4f2a41e941bdb8631350c3a5558d7dd36c16",
+      "steps": 50,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "RL",
+      "source_run": "Runs\\base_adaptation\\20261020T095152135496Z_main_source_endpoints_K1_medium_00_RL_c08011",
+      "checkpoint": "Runs\\base_adaptation\\20261020T095152135496Z_main_source_endpoints_K1_medium_00_RL_c08011\\checkpoints\\final.pt",
+      "checkpoint_sha256": "b48fc55d20e549a74709d2f9ee46cf860fdc626582aafbd293b1a17f316503ec",
+      "steps": 25,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "Disp",
+      "source_run": "Runs\\base_adaptation\\20261020T095205362682Z_main_source_endpoints_K1_medium_00_Disp_7f4446",
+      "checkpoint": "Runs\\base_adaptation\\20261020T095205362682Z_main_source_endpoints_K1_medium_00_Disp_7f4446\\checkpoints\\final.pt",
+      "checkpoint_sha256": "84f032374f780c3f5863075da1d06ec18d11f59adfcfbc546b2dcf9d67012bfe",
+      "steps": 1000,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "HardDisp",
+      "source_run": "Runs\\base_adaptation\\20261020T095329079638Z_main_source_endpoints_K1_medium_00_HardDisp_50b101",
+      "checkpoint": "Runs\\base_adaptation\\20261020T095329079638Z_main_source_endpoints_K1_medium_00_HardDisp_50b101\\checkpoints\\final.pt",
+      "checkpoint_sha256": "ef7ec8b11236ad1449a02c8327ed5faf374b490d15bc96f484e300c20aa5448b",
+      "steps": 1000,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "Original",
+      "source_run": "Runs\\base_adaptation\\20261020T095450897396Z_main_source_endpoints_K1_low_00_Original_3baf82",
+      "checkpoint": "Runs\\original_model\\20261019T172523794887Z_cosface_seed42_c38f1a\\checkpoints\\epoch_011_step_000770.pt",
+      "checkpoint_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391",
+      "steps": 0,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "GA",
+      "source_run": "Runs\\base_adaptation\\20261020T095456580890Z_main_source_endpoints_K1_low_00_GA_dcb4fd",
+      "checkpoint": "Runs\\base_adaptation\\20261020T095456580890Z_main_source_endpoints_K1_low_00_GA_dcb4fd\\checkpoints\\final.pt",
+      "checkpoint_sha256": "45a9d6c0a3db384edfa4c7aaf61c4b9cecbfbb76c4e232db12094ab2013c7e09",
+      "steps": 50,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "RL",
+      "source_run": "Runs\\base_adaptation\\20261020T095509135815Z_main_source_endpoints_K1_low_00_RL_908d76",
+      "checkpoint": "Runs\\base_adaptation\\20261020T095509135815Z_main_source_endpoints_K1_low_00_RL_908d76\\checkpoints\\final.pt",
+      "checkpoint_sha256": "2986a63c57c0494f33a3102daa7848d8feb2b87d14fae42b31f41efcb2436477",
+      "steps": 25,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "Disp",
+      "source_run": "Runs\\base_adaptation\\20261020T095522181166Z_main_source_endpoints_K1_low_00_Disp_3e8b51",
+      "checkpoint": "Runs\\base_adaptation\\20261020T095522181166Z_main_source_endpoints_K1_low_00_Disp_3e8b51\\checkpoints\\final.pt",
+      "checkpoint_sha256": "d1f28bf62b83de683849d1a16cab441df1d26d6afd9bd4256a43fbfb03846893",
+      "steps": 1000,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "HardDisp",
+      "source_run": "Runs\\base_adaptation\\20261020T095647105375Z_main_source_endpoints_K1_low_00_HardDisp_05fb1b",
+      "checkpoint": "Runs\\base_adaptation\\20261020T095647105375Z_main_source_endpoints_K1_low_00_HardDisp_05fb1b\\checkpoints\\final.pt",
+      "checkpoint_sha256": "dc1e194bd337289e66ef3fc7d04a61e7bdb2b16545818dcdce816d8167eb16ac",
+      "steps": 1000,
+      "original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391"
+    }
+  ]
+}

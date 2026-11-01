@@ -1,0 +1,4 @@
+run,architecture,objective,validation_rank1,validation_map,minimum_group_map,gate_passed,selected_epoch
+Runs/original_pilot/20261019T165034446829Z_normalized_ce_seed42_dec470,resnet18,normalized_ce,0.2325,0.19925914341340176,0.157333287852642,False,9
+Runs/original_pilot/20261019T165456878430Z_cosface_seed42_6bccbc,resnet18,cosface,0.2,0.18878436434901896,0.1411054748691472,False,9
+Runs/original_pilot/20261019T171844117806Z_cosface_seed42_7972e5,inception_resnet_v1,cosface,0.94,0.8983596777541284,0.8621265437147873,True,11

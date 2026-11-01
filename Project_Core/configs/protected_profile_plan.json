@@ -1,0 +1,23 @@
+{
+  "classification": "real_data_hardware_profile_only",
+  "config": "Project_Core/configs/protected_profile.json",
+  "config_sha256": "e475a9b92d6e313c9d6a143f9e0449fe42bbd3d10b4307acb2329446eb7a3c0b",
+  "wall_budget_seconds": 300,
+  "disk_reserve_gib": 3,
+  "entries": [
+    {
+      "request_id": "K1_medium_00",
+      "method": "uniform",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "lu_weighted",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    }
+  ]
+}

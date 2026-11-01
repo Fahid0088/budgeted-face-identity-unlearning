@@ -1,0 +1,75 @@
+{
+  "seeds": [
+    {
+      "seed": 42,
+      "best_epoch": 11,
+      "validation_rank1": 0.94,
+      "validation_map": 0.8983596777541284,
+      "test_rank1": 0.945,
+      "test_map": 0.9006595673021809,
+      "training_seconds": 116.60251739999967,
+      "median_update_ms": 68.9108500000657,
+      "mean_data_ms": 21.76670297619802,
+      "update_and_data_images_per_second": 143.20846405923055,
+      "peak_allocated_bytes": 548908032,
+      "peak_reserved_bytes": 618659840,
+      "checkpoint_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391",
+      "run": "Runs\\original_model\\20261019T172523794887Z_cosface_seed42_c38f1a",
+      "test_run": "Runs/original_evaluation/20261019T173350633329Z_original_seed42_test_c0e780"
+    },
+    {
+      "seed": 123,
+      "best_epoch": 10,
+      "validation_rank1": 0.9475,
+      "validation_map": 0.9022638428290655,
+      "test_rank1": 0.9425,
+      "test_map": 0.9000564516447449,
+      "training_seconds": 223.26744640000015,
+      "median_update_ms": 190.95065000010436,
+      "mean_data_ms": 42.411423690467544,
+      "update_and_data_images_per_second": 75.86549276182272,
+      "peak_allocated_bytes": 548908032,
+      "peak_reserved_bytes": 618659840,
+      "checkpoint_sha256": "7b1b19875f19d9025dc564354eb206817f6b8e6f108ae53587d89085c6ca9cf5",
+      "run": "Runs\\original_model\\20261019T172732173410Z_cosface_seed123_d15e9c",
+      "test_run": "Runs/original_evaluation/20261019T173357562863Z_original_seed123_test_d3c5b3"
+    },
+    {
+      "seed": 2026,
+      "best_epoch": 11,
+      "validation_rank1": 0.9475,
+      "validation_map": 0.8998872818451552,
+      "test_rank1": 0.95,
+      "test_map": 0.8998580569141417,
+      "training_seconds": 94.99868680000054,
+      "median_update_ms": 70.27210000023842,
+      "mean_data_ms": 17.020295595242324,
+      "update_and_data_images_per_second": 179.3883546629866,
+      "peak_allocated_bytes": 548908032,
+      "peak_reserved_bytes": 618659840,
+      "checkpoint_sha256": "f1891bc0d8eca8d6b065feb28fecd68a1399ad5939b7d6c54ce343e09c70f91d",
+      "run": "Runs\\original_model\\20261019T173123288216Z_cosface_seed2026_de57a2",
+      "test_run": "Runs/original_evaluation/20261019T173404286253Z_original_seed2026_test_700d29"
+    }
+  ],
+  "aggregate": {
+    "validation_rank1": {
+      "mean": 0.945,
+      "sample_sd_across_three_training_seeds": 0.004330127018922229
+    },
+    "validation_map": {
+      "mean": 0.9001702674761164,
+      "sample_sd_across_three_training_seeds": 0.0019674061308198308
+    },
+    "test_rank1": {
+      "mean": 0.9458333333333333,
+      "sample_sd_across_three_training_seeds": 0.003818813079129846
+    },
+    "test_map": {
+      "mean": 0.9001913586203557,
+      "sample_sd_across_three_training_seeds": 0.00041743819253280747
+    }
+  },
+  "statistical_unit": "trained checkpoint; paired common split, no independent-query confidence claim",
+  "n_training_seeds": 3
+}

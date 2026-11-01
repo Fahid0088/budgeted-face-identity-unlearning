@@ -1,0 +1,40 @@
+{
+  "enum": "ResNet18_Weights.IMAGENET1K_V1",
+  "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+  "role": "generic ImageNet object pretraining",
+  "artifact": "Project_Core\\artifacts\\pretrained\\resnet18-f37072fd.pth",
+  "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "bytes": 46830571,
+  "official_prefix_verified": "f37072fd",
+  "face_pretrained": false,
+  "target_identity_exposure": "unknown incidental ImageNet image exposure; no target-person absence guarantee",
+  "source_inference_resolution": 224,
+  "local_resolution": 112,
+  "preprocessing_source": {
+    "url": "https://docs.pytorch.org/vision/0.24/models/generated/torchvision.models.resnet18.html",
+    "status": 200,
+    "snapshot": "Runs\\setup\\20261019T163359709605Z_phase02_imagenet_acquisition_f2ccb3\\torchvision_resnet18.html",
+    "sha256": "8bd7587d10d42afc6c5107f78229de9c476086462a345e6b8c8b81fae2b8f5a9"
+  },
+  "source_snapshots": [
+    {
+      "url": "https://docs.pytorch.org/vision/0.24/models/generated/torchvision.models.resnet18.html",
+      "status": 200,
+      "snapshot": "Runs\\setup\\20261019T163359709605Z_phase02_imagenet_acquisition_f2ccb3\\torchvision_resnet18.html",
+      "sha256": "8bd7587d10d42afc6c5107f78229de9c476086462a345e6b8c8b81fae2b8f5a9"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/notes/randomness.html",
+      "status": 200,
+      "snapshot": "Runs\\setup\\20261019T163359709605Z_phase02_imagenet_acquisition_f2ccb3\\torch_randomness.html",
+      "sha256": "6d108f794e3201731ff82d96b97bcffd54023b277eca5e1baea6290a1830601f"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/amp.html",
+      "status": 200,
+      "snapshot": "Runs\\setup\\20261019T163359709605Z_phase02_imagenet_acquisition_f2ccb3\\torch_amp.html",
+      "sha256": "b6001ba3db6350750981eb67b38dd9ff4cb9cdc9bb027e77266e127ace461db1"
+    }
+  ],
+  "acquisition_run": "Runs\\setup\\20261019T163359709605Z_phase02_imagenet_acquisition_f2ccb3"
+}

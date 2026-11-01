@@ -1,0 +1,43 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+Data/
+Checkpoints/
+Runs/
+Logs/
+*.pt
+*.pth
+.env
+
+# Local documents: source papers, coursework and assistant instructions
+Research_Papers/
+Proposal/
+AGENTS.md
+CLAUDE.md
+.claude/
+
+# Project_Guides stays local except the lock and gate files the code reads
+Project_Guides/*
+!Project_Guides/phase02_training_lock.json
+!Project_Guides/phase02_gate.json
+!Project_Guides/phase02_test_release.json
+!Project_Guides/phase03_gate.json
+!Project_Guides/phase03_test_release.json
+!Project_Guides/phase04_results.json
+!Project_Guides/phase04_figures.json
+!Project_Guides/phase04_validation_lock.json
+
+# Scripts that only write local notes or need local-only documents
+Project_Core/scripts/write_phase1_handoff.py
+Project_Core/scripts/write_phase3_guides.py
+Project_Core/scripts/write_phase4_guides.py
+Project_Core/scripts/update_phase3_status.py
+Project_Core/scripts/close_phase3.py
+Project_Core/scripts/close_phase4.py
+Project_Core/scripts/collect_phase0_evidence.py
+Project_Core/scripts/extract_published_reference.py
+Project_Core/scripts/check_project.py
+Project_Core/scripts/verify_setup.py

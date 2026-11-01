@@ -1,0 +1,29 @@
+profile: reduced_compute_adaptation
+artifact_kind: setup_synthetic_hardware_profile
+research_result: false
+seed: 42
+device: cuda
+model:
+  architecture: resnet18
+  initialization: random_for_profile_only
+  embedding_dim: 128
+  classes: 100
+  image_size: 112
+runtime:
+  batch_sizes: [8, 16, 32]
+  modes: [cosface_train, hard_dispersion]
+  warmup_steps: 3
+  measured_steps: 10
+  mixed_precision: true
+  amp_initial_scale: 1024.0  # Default65536 overflowed during random CosFace warmup; failed run retained.
+  deterministic: true
+  target_peak_reserved_gib: 5.0
+optimizer:
+  name: SGD
+  momentum: 0.9
+  weight_decay: 0.0005
+  learning_rate_train: 0.001
+  learning_rate_unlearn: 0.0001
+cosface: {margin: 0.4, scale: 64.0}
+dispersion: {margin: 0.2, retain_weight: 0.0}
+# Random tensors and random weights profile compute only; no face accuracy is measured.

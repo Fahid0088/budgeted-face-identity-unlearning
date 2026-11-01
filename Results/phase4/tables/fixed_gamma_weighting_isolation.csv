@@ -1,0 +1,12 @@
+request_id,budget_multiple,gamma,left,right,matched_forgetting,retained_map_delta_right_minus_left
+K1_high_00,3,0.1,uniform,lu_weighted,True,-0.0010758649087735384
+K1_high_00,3,1.0,uniform,lu_weighted,True,-0.0011137934857691212
+K1_low_00,3,0.01,uniform,lu_weighted,False,0.0013932572283523736
+K1_low_00,3,0.1,uniform,lu_weighted,True,-0.000736715175433722
+K1_low_00,3,1.0,uniform,lu_weighted,True,-0.0018556060928058837
+K1_medium_00,2,0.1,uniform,lu_weighted,True,-0.0014431870206593755
+K1_medium_00,2,1.0,uniform,lu_weighted,True,0.0007883017650320845
+K1_medium_00,3,0.1,uniform,lu_weighted,True,-0.0025939186253582935
+K1_medium_00,3,1.0,uniform,lu_weighted,True,-0.0012300579467001693
+K1_medium_00,4,0.1,uniform,lu_weighted,True,-0.0010308680974754347
+K1_medium_00,4,1.0,uniform,lu_weighted,True,-0.00011762700830086903

@@ -1,0 +1,17 @@
+{
+  "bundle_sha256": "5579340b202fd4d0ba21e3cf33b5657c08db6eb14463bd0251d8e406f5d0dcac",
+  "files": {
+    "candidates.csv": "2f7681a82d77445bf7af095587c45e1c781e0edda2bd933077eb4019ea01b87b",
+    "groups.csv": "32d1c30076c33667d29311f91c8d88a2ba0b1f28d3d64566fa17d61d2975114d",
+    "protocol.json": "a899d31b29c533d23fb802ed6a26105aadb53e6844187bd4817b5d760296d527",
+    "requests.json": "e8111630c8ec43126435ff739c5cda09321541dbd255e0e203e834896ed2be1c",
+    "test.csv": "38990b38899181ba567a3c5c6ea68b275c008282aaaec9ca08e1121b91de8493",
+    "test_gallery.csv": "38990b38899181ba567a3c5c6ea68b275c008282aaaec9ca08e1121b91de8493",
+    "test_queries.csv": "38990b38899181ba567a3c5c6ea68b275c008282aaaec9ca08e1121b91de8493",
+    "train_balanced.csv": "b14537445269b593ba911282889ec6b856491781a8b1a3b670c315b241a3c27e",
+    "train_imbalanced.csv": "9f583799ba46292c5022ce1c6951336be489e8b0cb1a3d0750f6ad7ac7079abf",
+    "validation.csv": "e729fd86d62bd5aec02da85bf380bec7a3287ad75a993dbcd3666fab7c1c62d0",
+    "validation_gallery.csv": "e729fd86d62bd5aec02da85bf380bec7a3287ad75a993dbcd3666fab7c1c62d0",
+    "validation_queries.csv": "e729fd86d62bd5aec02da85bf380bec7a3287ad75a993dbcd3666fab7c1c62d0"
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "phase": 2,
+  "status": "complete_reduced_compute_adaptation",
+  "client_date": "2026-10-19",
+  "tests_passed": 66,
+  "architecture": "inception_resnet_v1",
+  "pretraining": "VGGFace2 maintainer-release port",
+  "embedding_dim": 512,
+  "image_size": 160,
+  "main_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "quality_gate_passed_all_seeds": true,
+  "test_registry_frozen_before_test": true,
+  "checkpoint_reload_verified_all_seeds": true,
+  "resume_gpu_max_abs_diff": 0.0,
+  "runtime_check_evidence": [
+    "Runs/training_checks/20261019T164921029422Z_phase02_real_gpu_software_checks_fab368",
+    "Runs/training_checks/20261019T171424968347Z_phase02_real_gpu_software_checks_4b374f"
+  ],
+  "models": [
+    {
+      "seed": 42,
+      "run": "Runs\\original_model\\20261019T172523794887Z_cosface_seed42_c38f1a",
+      "checkpoint": "D:\\Documents\\Semester7\\Business_Research\\Project\\Runs\\original_model\\20261019T172523794887Z_cosface_seed42_c38f1a\\checkpoints\\epoch_011_step_000770.pt",
+      "checkpoint_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391",
+      "selected_epoch": 11,
+      "validation": {
+        "classification_loss": 0.15841503202915191,
+        "classification_accuracy": 0.97,
+        "macro_rank1": 0.94,
+        "macro_map": 0.8983596777541284,
+        "rank1": 0.94,
+        "map": 0.8983596777541284,
+        "compactness": 0.630064424984157,
+        "per_group": [
+          {
+            "group": "all",
+            "identities": 100,
+            "queries": 400,
+            "rank1": 0.94,
+            "map": 0.8983596777541284,
+            "compactness": 0.630064424984157
+          },
+          {
+            "group": "high",
+            "identities": 50,
+            "queries": 200,
+            "rank1": 0.92,
+            "map": 0.8621265437147873,
+            "compactness": 0.5966187115758658
+          },
+          {
+            "group": "medium",
+            "identities": 30,
+            "queries": 120,
+            "rank1": 0.95,
+            "map": 0.9108524376452007,
+            "compactness": 0.64224873483181
+          },
+          {
+            "group": "low",
+            "identities": 20,
+            "queries": 80,
+            "rank1": 0.975,
+            "map": 0.970203373015873,
+            "compactness": 0.6954022437334061
+          }
+        ],
+        "evaluation_seconds": 0.8888589999996839,
+        "query_count": 400,
+        "positives_per_query": [
+          3
+        ]
+      },
+      "test_run": "Runs/original_evaluation/20261019T173350633329Z_original_seed42_test_c0e780",
+      "test": {
+        "classification_loss": 0.1723117384314537,
+        "classification_accuracy": 0.9625,
+        "macro_rank1": 0.945,
+        "macro_map": 0.9006595673021809,
+        "rank1": 0.945,
+        "map": 0.9006595673021809,
+        "compactness": 0.6343764224648476,
+        "per_group": [
+          {
+            "group": "all",
+            "identities": 100,
+            "queries": 400,
+            "rank1": 0.945,
+            "map": 0.9006595673021809,
+            "compactness": 0.6343764224648476
+          },
+          {
+            "group": "high",
+            "identities": 50,
+            "queries": 200,
+            "rank1": 0.925,
+            "map": 0.8783286273937574,
+            "compactness": 0.6232791692018509
+          },
+          {
+            "group": "medium",
+            "identities": 30,
+            "queries": 120,
+            "rank1": 0.9416666666666667,
+            "map": 0.8902619564621178,
+            "compactness": 0.6263658861319225
+          },
+          {
+            "group": "low",
+            "identities": 20,
+            "queries": 80,
+            "rank1": 1.0,
+            "map": 0.9720833333333333,
+            "compactness": 0.674135360121727
+          }
+        ],
+        "evaluation_seconds": 1.241403199999695,
+        "query_count": 400,
+        "positives_per_query": [
+          3
+        ]
+      }
+    },
+    {
+      "seed": 123,
+      "run": "Runs\\original_model\\20261019T172732173410Z_cosface_seed123_d15e9c",
+      "checkpoint": "D:\\Documents\\Semester7\\Business_Research\\Project\\Runs\\original_model\\20261019T172732173410Z_cosface_seed123_d15e9c\\checkpoints\\epoch_010_step_000700.pt",
+      "checkpoint_sha256": "7b1b19875f19d9025dc564354eb206817f6b8e6f108ae53587d89085c6ca9cf5",
+      "selected_epoch": 10,
+      "validation": {
+        "classification_loss": 0.18303768903017045,
+        "classification_accuracy": 0.955,
+        "macro_rank1": 0.9475,
+        "macro_map": 0.9022638428290655,
+        "rank1": 0.9475,
+        "map": 0.9022638428290654,
+        "compactness": 0.6299098206683993,
+        "per_group": [
+          {
+            "group": "all",
+            "identities": 100,
+            "queries": 400,
+            "rank1": 0.9475,
+            "map": 0.9022638428290655,
+            "compactness": 0.6299098206683993
+          },
+          {
+            "group": "high",
+            "identities": 50,
+            "queries": 200,
+            "rank1": 0.925,
+            "map": 0.8641749920554374,
+            "compactness": 0.5963443579524755
+          },
+          {
+            "group": "medium",
+            "identities": 30,
+            "queries": 120,
+            "rank1": 0.9666666666666667,
+            "map": 0.919258457591791,
+            "compactness": 0.6425278902053833
+          },
+          {
+            "group": "low",
+            "identities": 20,
+            "queries": 80,
+            "rank1": 0.975,
+            "map": 0.9719940476190476,
+            "compactness": 0.6948963731527329
+          }
+        ],
+        "evaluation_seconds": 0.9547855000000709,
+        "query_count": 400,
+        "positives_per_query": [
+          3
+        ]
+      },
+      "test_run": "Runs/original_evaluation/20261019T173357562863Z_original_seed123_test_d3c5b3",
+      "test": {
+        "classification_loss": 0.1855865988135338,
+        "classification_accuracy": 0.9525,
+        "macro_rank1": 0.9425,
+        "macro_map": 0.9000564516447449,
+        "rank1": 0.9425,
+        "map": 0.9000564516447449,
+        "compactness": 0.634772655069828,
+        "per_group": [
+          {
+            "group": "all",
+            "identities": 100,
+            "queries": 400,
+            "rank1": 0.9425,
+            "map": 0.9000564516447449,
+            "compactness": 0.634772655069828
+          },
+          {
+            "group": "high",
+            "identities": 50,
+            "queries": 200,
+            "rank1": 0.93,
+            "map": 0.878364508815561,
+            "compactness": 0.6241003781557083
+          },
+          {
+            "group": "medium",
+            "identities": 30,
+            "queries": 120,
+            "rank1": 0.925,
+            "map": 0.8891904458163362,
+            "compactness": 0.6262078901131948
+          },
+          {
+            "group": "low",
+            "identities": 20,
+            "queries": 80,
+            "rank1": 1.0,
+            "map": 0.9705853174603174,
+            "compactness": 0.6743004947900773
+          }
+        ],
+        "evaluation_seconds": 1.285205600000154,
+        "query_count": 400,
+        "positives_per_query": [
+          3
+        ]
+      }
+    },
+    {
+      "seed": 2026,
+      "run": "Runs\\original_model\\20261019T173123288216Z_cosface_seed2026_de57a2",
+      "checkpoint": "D:\\Documents\\Semester7\\Business_Research\\Project\\Runs\\original_model\\20261019T173123288216Z_cosface_seed2026_de57a2\\checkpoints\\epoch_011_step_000770.pt",
+      "checkpoint_sha256": "f1891bc0d8eca8d6b065feb28fecd68a1399ad5939b7d6c54ce343e09c70f91d",
+      "selected_epoch": 11,
+      "validation": {
+        "classification_loss": 0.15482533365488052,
+        "classification_accuracy": 0.9675,
+        "macro_rank1": 0.9475,
+        "macro_map": 0.8998872818451552,
+        "rank1": 0.9475,
+        "map": 0.8998872818451553,
+        "compactness": 0.6295602594688535,
+        "per_group": [
+          {
+            "group": "all",
+            "identities": 100,
+            "queries": 400,
+            "rank1": 0.9475,
+            "map": 0.8998872818451552,
+            "compactness": 0.6295602594688535
+          },
+          {
+            "group": "high",
+            "identities": 50,
+            "queries": 200,
+            "rank1": 0.925,
+            "map": 0.8621569922066399,
+            "compactness": 0.5959066043049097
+          },
+          {
+            "group": "medium",
+            "identities": 30,
+            "queries": 120,
+            "rank1": 0.9666666666666667,
+            "map": 0.9159267725786043,
+            "compactness": 0.6419209678967793
+          },
+          {
+            "group": "low",
+            "identities": 20,
+            "queries": 80,
+            "rank1": 0.975,
+            "map": 0.9701537698412699,
+            "compactness": 0.6951533347368241
+          }
+        ],
+        "evaluation_seconds": 0.9599125000004278,
+        "query_count": 400,
+        "positives_per_query": [
+          3
+        ]
+      },
+      "test_run": "Runs/original_evaluation/20261019T173404286253Z_original_seed2026_test_700d29",
+      "test": {
+        "classification_loss": 0.1558742815256119,
+        "classification_accuracy": 0.97,
+        "macro_rank1": 0.95,
+        "macro_map": 0.8998580569141417,
+        "rank1": 0.95,
+        "map": 0.8998580569141416,
+        "compactness": 0.6340842141211033,
+        "per_group": [
+          {
+            "group": "all",
+            "identities": 100,
+            "queries": 400,
+            "rank1": 0.95,
+            "map": 0.8998580569141417,
+            "compactness": 0.6340842141211033
+          },
+          {
+            "group": "high",
+            "identities": 50,
+            "queries": 200,
+            "rank1": 0.93,
+            "map": 0.8762846660999822,
+            "compactness": 0.6242005771398544
+          },
+          {
+            "group": "medium",
+            "identities": 30,
+            "queries": 120,
+            "rank1": 0.95,
+            "map": 0.8941218573249459,
+            "compactness": 0.6249984219670296
+          },
+          {
+            "group": "low",
+            "identities": 20,
+            "queries": 80,
+            "rank1": 1.0,
+            "map": 0.9673958333333333,
+            "compactness": 0.672421994805336
+          }
+        ],
+        "evaluation_seconds": 1.241269099999954,
+        "query_count": 400,
+        "positives_per_query": [
+          3
+        ]
+      }
+    }
+  ],
+  "metrics": {
+    "validation_rank1": {
+      "mean": 0.945,
+      "sample_sd_across_three_training_seeds": 0.004330127018922229
+    },
+    "validation_map": {
+      "mean": 0.9001702674761164,
+      "sample_sd_across_three_training_seeds": 0.0019674061308198308
+    },
+    "test_rank1": {
+      "mean": 0.9458333333333333,
+      "sample_sd_across_three_training_seeds": 0.003818813079129846
+    },
+    "test_map": {
+      "mean": 0.9001913586203557,
+      "sample_sd_across_three_training_seeds": 0.00041743819253280747
+    }
+  },
+  "verification": "Logs/phase02/20261019T172216673931Z",
+  "training_template_sha256": "8360bd6f7c9cf17ee15668c5ac6d8f596d35c43884fb0570767b5109f3ec3376",
+  "claim_boundary": "Behavioral identity suppression only; target-person pretraining exposure unknown; no certified deletion or numeric author-table reproduction."
+}

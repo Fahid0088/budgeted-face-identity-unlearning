@@ -1,0 +1,284 @@
+{
+  "classification": "protected_adaptation_validation_extension",
+  "client_date": "2026-10-23",
+  "config": "Project_Core/configs/protected_main.json",
+  "config_sha256": "b05f95ce5a52d9ddfaa973a02380a94f875d5f732fe111e64bb7ce5c3747d7ff",
+  "wall_budget_seconds": 7200,
+  "disk_reserve_gib": 3,
+  "entries": [
+    {
+      "request_id": "K1_high_00",
+      "method": "no_repair",
+      "budget_multiple": 3,
+      "gamma": 0.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_high_00",
+      "method": "random",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_high_00",
+      "method": "random",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_high_00",
+      "method": "uniform",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_high_00",
+      "method": "uniform",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_high_00",
+      "method": "count_only",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_high_00",
+      "method": "count_only",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_high_00",
+      "method": "lu_weighted",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_high_00",
+      "method": "lu_weighted",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "no_repair",
+      "budget_multiple": 3,
+      "gamma": 0.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "random",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "random",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "uniform",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "uniform",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "count_only",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "count_only",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "lu_weighted",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_low_00",
+      "method": "lu_weighted",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "random",
+      "budget_multiple": 2,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "random",
+      "budget_multiple": 2,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "uniform",
+      "budget_multiple": 2,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "uniform",
+      "budget_multiple": 2,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "count_only",
+      "budget_multiple": 2,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "count_only",
+      "budget_multiple": 2,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "lu_weighted",
+      "budget_multiple": 2,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "lu_weighted",
+      "budget_multiple": 2,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "random",
+      "budget_multiple": 4,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "random",
+      "budget_multiple": 4,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "uniform",
+      "budget_multiple": 4,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "uniform",
+      "budget_multiple": 4,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "count_only",
+      "budget_multiple": 4,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "count_only",
+      "budget_multiple": 4,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "lu_weighted",
+      "budget_multiple": 4,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "lu_weighted",
+      "budget_multiple": 4,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "full_retain",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "uniform",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "no_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "uniform",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "no_pilot"
+    }
+  ],
+  "calibration_analysis": "Runs\\budget_analysis\\20261023T110513261776Z_phase04_calibration_4e0e56",
+  "measured_calibration_runs": 9,
+  "measured_calibration_summed_wall_seconds": 703.1824732000005,
+  "scope": "B3R high/low; B2R/4R medium; no-repair/full-retain/operational controls; no proposed allocator",
+  "operational_control_amendment": "Preserve planned gamma1 no-pilot control; also run gamma0.1 so both fixed candidates have equal search effort with shared-pilot uniform. Amendment frozen before controls, validation-only.",
+  "gamma_grid": [
+    0.1,
+    1.0
+  ],
+  "test_used": false,
+  "b3r_independent_requests": 3,
+  "budget_curve_independent_requests": 1,
+  "final_total_main_runs": 46,
+  "projected_additional_checkpoint_gib": 3.8249418139457703,
+  "matched_rule_frozen": "phase04_pre_pilot_protocol.md; no weaker-forgetting claims"
+}

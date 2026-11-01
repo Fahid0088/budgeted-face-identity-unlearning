@@ -1,0 +1,41 @@
+# REFERENCE ONLY: extracted from local WACVW 2026 paper, Section 5.5, PDF p.6.
+# These are published settings, not executed settings or measured results.
+profile: published_reference_only
+source: Research_Papers/Zakharov_Face_Identity_Unlearning_for_Retrieval_via_Embedding_Dispersion_WACVW_2026_paper.pdf
+architecture: IResNet-50
+initialization: InsightFace pretrained Glint360K CosFace
+embedding_dim: 512
+finetuning:
+  optimizer: SGD
+  learning_rate: 0.001
+  momentum: 0.9
+  weight_decay: 0.0005
+  batch_size: 128
+  epochs: 10
+  scheduler: linear_decay
+  cosface_margin: 0.4
+  cosface_scale: 64
+unlearning:
+  optimizer: SGD
+  learning_rate_dispersion: 0.0001
+  learning_rate_gradient_ascent: 0.00001
+  learning_rate_boundary_shrink: 0.00001
+  margin: 0.2
+  batch_size: 32
+  iterations: 1000
+  retain_weight_dispersion: 0.0
+  augmentation: random_horizontal_flip
+  vggface2_batch_size: 160
+forget_identities: 10
+evaluation: base and extended CelebA; CFP-FP and VGGFace2 retention; IJB-B distractors
+hardware: NVIDIA A40 48GB
+# Details not fully specified in the source must be marked unknown, not guessed.
+
+# Phase0 supplement audit: selected baselines, source PDFp2 shaded rows.
+baseline_selected_training_lengths:
+  random_labeling: 25
+  gradient_ascent: 50
+  boundary_shrink: 500
+  lipschitz_unlearning: 1000
+  contrastive_unlearning: 250
+# Gray HeadFreeze alternatives were not selected; complete head/BN code remains unknown.

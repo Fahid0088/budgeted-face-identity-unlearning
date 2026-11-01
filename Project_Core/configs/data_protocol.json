@@ -1,0 +1,23 @@
+{
+  "protocol_version": "celeba100-v1",
+  "classification": "reduced_compute_adaptation",
+  "dataset": "CelebA original aligned/cropped JPEG",
+  "identities": 100,
+  "candidates_per_identity": 24,
+  "validation_per_identity": 4,
+  "test_per_identity": 4,
+  "balanced_train_per_identity": 8,
+  "groups": [
+    {"group": "high", "identities": 50, "train": 16},
+    {"group": "medium", "identities": 30, "train": 8},
+    {"group": "low", "identities": 20, "train": 4}
+  ],
+  "seeds": {"split": 42001, "requests": 42002, "selection": 42003},
+  "training_seeds": [42, 123, 2026],
+  "requests_per_group_and_k": 3,
+  "forget_counts": [1, 5],
+  "near_duplicate_rule": {"name": "dhash64_and_ahash64", "dhash_max_distance": 2, "ahash_max_distance": 2},
+  "gallery": "all held-out images, leave one out, forgotten positives retained",
+  "tie_breaking": "stable gallery manifest order",
+  "similarity_chunk_size": 128
+}

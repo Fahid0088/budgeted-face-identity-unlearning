@@ -1,0 +1,40 @@
+{
+  "role": "face-pretrained alternative after both ImageNet pilots failed frozen gate",
+  "architecture": "inception_resnet_v1",
+  "commit": "787da06156087cd6b616fe6608213722bddc30cd",
+  "artifact_url": "https://github.com/timesler/facenet-pytorch/releases/download/v2.2.9/20180402-114759-vggface2.pt",
+  "author_unlearning_checkpoint": false,
+  "pip_install": false,
+  "kind": "VGGFACE2_FACENET",
+  "artifact": "Project_Core\\artifacts\\pretrained\\20180402-114759-vggface2.pt",
+  "sha256": "281cebca8662831adb987a874bdcb36e73f5b1c6dc5ee5878f305e985625d99b",
+  "bytes": 111898327,
+  "face_pretrained": true,
+  "pretraining_identities": 8631,
+  "target_identity_exposure": "CelebA/VGGFace2 target-person overlap unknown and plausible; no unseen-person or certified pretraining-removal claim",
+  "embedding_dim_native": 512,
+  "source_image_size": 160,
+  "source_standardization": "(RGB_pixel - 127.5) / 128",
+  "original_face_alignment": "MTCNN recommended upstream; local CelebA aligned crop with deterministic center-square is an explicit adaptation",
+  "source_files": {
+    "architecture": {
+      "url": "https://raw.githubusercontent.com/timesler/facenet-pytorch/787da06156087cd6b616fe6608213722bddc30cd/models/inception_resnet_v1.py",
+      "sha256": "ed9ad5168bb45da68850a4e84667eb665226068a95ec9fdd03fb554850d7b749",
+      "snapshot": "Runs\\setup\\20261019T171208151318Z_phase02_vggface2_acquisition_0572f0\\architecture.txt"
+    },
+    "license": {
+      "url": "https://raw.githubusercontent.com/timesler/facenet-pytorch/787da06156087cd6b616fe6608213722bddc30cd/LICENSE.md",
+      "sha256": "9fac5781e1529f4dd1a045716e1859436038d2def9e108d101b6df20c5a11318",
+      "snapshot": "Runs\\setup\\20261019T171208151318Z_phase02_vggface2_acquisition_0572f0\\license.txt"
+    },
+    "readme": {
+      "url": "https://raw.githubusercontent.com/timesler/facenet-pytorch/787da06156087cd6b616fe6608213722bddc30cd/README.md",
+      "sha256": "17d69b7ce128be9ba1b6c36794fa61137856c551e7e8c35e229d6798019510e3",
+      "snapshot": "Runs\\setup\\20261019T171208151318Z_phase02_vggface2_acquisition_0572f0\\readme.txt"
+    }
+  },
+  "vendored_sha256": "497a7b14e2a53fc357ef61d262154e3f66fc15a3fe2bac16cf493281daccc872",
+  "modifications": "Only unused downloader imports and load_weights/get_torch_home removed; implicit downloads raise. Architecture tensor operations unchanged.",
+  "comparison_limit": "Architecture and preprocessing differ from ResNet18 ImageNet pilots; not a controlled pretraining-only comparison",
+  "acquisition_run": "Runs\\setup\\20261019T171208151318Z_phase02_vggface2_acquisition_0572f0"
+}

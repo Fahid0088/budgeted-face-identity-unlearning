@@ -1,0 +1,16 @@
+request_id,method,forget_hash_verified_images,forget_decoded_optimization_images,forget_optimization_views,retain_hash_verified_images,retain_decoded_optimization_images,retain_optimization_views,strict_retained_byte_access_union
+K1_high_00,Original,0,0,0,0,0,0,0
+K1_high_00,GA,16,16,800,0,0,0,0
+K1_high_00,RL,16,16,400,1104,570,800,1104
+K1_high_00,Disp,16,16,16000,0,0,0,0
+K1_high_00,HardDisp,16,16,16000,0,0,0,0
+K1_medium_00,Original,0,0,0,0,0,0,0
+K1_medium_00,GA,8,8,400,0,0,0,0
+K1_medium_00,RL,8,8,200,1112,588,800,1112
+K1_medium_00,Disp,8,8,8000,0,0,0,0
+K1_medium_00,HardDisp,8,8,8000,0,0,0,0
+K1_low_00,Original,0,0,0,0,0,0,0
+K1_low_00,GA,4,4,200,0,0,0,0
+K1_low_00,RL,4,4,100,1116,593,800,1116
+K1_low_00,Disp,4,4,4000,0,0,0,0
+K1_low_00,HardDisp,4,4,4000,0,0,0,0

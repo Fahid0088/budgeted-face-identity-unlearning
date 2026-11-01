@@ -1,0 +1,16 @@
+{
+  "version": "original-quality-v1",
+  "defined_before_pilot_results": true,
+  "per_group_min_macro_rank1": 0.35,
+  "per_group_min_macro_map": 0.2,
+  "overall_min_macro_rank1": 0.5,
+  "overall_min_macro_map": 0.3,
+  "late_epochs": 3,
+  "max_late_map_drop_from_run_best": 0.1,
+  "require_finite_training": true,
+  "require_optimizer_updates": true,
+  "rationale": "All count groups must have substantial retrieval headroom above random ranking before suppression/collateral damage is studied; these are local study adequacy criteria, not paper-table targets. Late checkpoints must avoid a >0.10 mAP collapse from best validation. Thresholds are frozen before any pilot retrieval.",
+  "chance_rank1": 0.007518796992481203,
+  "chance_map_formula": "H_399/399 + (2/398)*(1-H_399/399)",
+  "test_feedback_allowed": false
+}

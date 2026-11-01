@@ -1,0 +1,20 @@
+# Starter settings; measure runtime and VRAM before locking a research protocol.
+profile: reduced_compute_adaptation
+seed: 42
+device: cuda
+model:
+  architecture: resnet18
+  initialization: none  # Phase 2 must explicitly record checkpoint provenance.
+  embedding_dim: 128
+  image_size: 112
+runtime:
+  batch_size: 16
+  num_workers: 0
+  pin_memory: true
+  mixed_precision: true
+  precision: float16
+  deterministic: true
+  checkpoint_every: 100
+  log_every: 10
+  target_peak_reserved_gib: 5.0
+# Author paper settings live in paper_reference.yaml; never relabel this profile as exact reproduction.

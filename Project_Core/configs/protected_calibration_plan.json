@@ -1,0 +1,101 @@
+{
+  "classification": "protected_adaptation_validation_calibration",
+  "client_date": "2026-10-23",
+  "config": "Project_Core/configs/protected_main.json",
+  "config_sha256": "b05f95ce5a52d9ddfaa973a02380a94f875d5f732fe111e64bb7ce5c3747d7ff",
+  "wall_budget_seconds": 2700,
+  "disk_reserve_gib": 3,
+  "entries": [
+    {
+      "request_id": "K1_medium_00",
+      "method": "no_repair",
+      "budget_multiple": 3,
+      "gamma": 0.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "random",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "random",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "uniform",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "uniform",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "count_only",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "count_only",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "lu_weighted",
+      "budget_multiple": 3,
+      "gamma": 0.1,
+      "protocol": "shared_pilot"
+    },
+    {
+      "request_id": "K1_medium_00",
+      "method": "lu_weighted",
+      "budget_multiple": 3,
+      "gamma": 1.0,
+      "protocol": "shared_pilot"
+    }
+  ],
+  "measured_profiles": [
+    {
+      "method": "uniform",
+      "update_seconds": 13.141227800004344,
+      "actual_post_pilot_updates": 40,
+      "cache_switch_seconds": 4.476710599999933,
+      "evaluation_seconds": 4.501049499998771,
+      "peak_reserved_bytes": 689963008
+    },
+    {
+      "method": "lu_weighted",
+      "update_seconds": 5.728089899990664,
+      "actual_post_pilot_updates": 40,
+      "cache_switch_seconds": 3.520878299999822,
+      "evaluation_seconds": 2.2868154999996477,
+      "peak_reserved_bytes": 692060160
+    }
+  ],
+  "conservative_update_seconds_per_step": 0.3285306950001086,
+  "projected_update_seconds": 1419.2526024004692,
+  "scope": "500-update B3R calibration on preselected medium00; freeze measured extension only after inspecting feasibility/runtime",
+  "no_test_access": true,
+  "matched_forgetting_rule": {
+    "max_map_increase_over_no_repair": 0.05,
+    "max_rank1_increase": 0.25,
+    "max_compactness_increase": 0.1
+  },
+  "planned_later_scope": "B3R high00/low00; B2R/4R medium00; no-repair controls, full-retain and no-pilot diagnostics. No contribution selector."
+}
