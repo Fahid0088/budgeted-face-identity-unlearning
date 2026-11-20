@@ -1,0 +1,550 @@
+{
+  "name": "stage_d",
+  "config": "Project_Core/configs/contribution_main.json",
+  "run_cap": 40,
+  "wall_budget_seconds": 14400,
+  "disk_reserve_gib": 5,
+  "entries": [
+    {
+      "stage": "D",
+      "arm": "damage_count_B2R",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "damage_count",
+        "budget_multiple": 2,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "damage_only_B2R",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "damage_only",
+        "budget_multiple": 2,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "shuffled_damage_B2R",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "shuffled_damage",
+        "budget_multiple": 2,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "damage_count_B3R",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "damage_count",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "damage_only_B3R",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "damage_only",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "shuffled_damage_B3R",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "shuffled_damage",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "damage_count_B3R",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "damage_count",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "D",
+      "arm": "damage_only_B3R",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "damage_only",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "D",
+      "arm": "shuffled_damage_B3R",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "shuffled_damage",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "D",
+      "arm": "damage_count_B3R",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "damage_count",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "D",
+      "arm": "damage_only_B3R",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "damage_only",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "D",
+      "arm": "shuffled_damage_B3R",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "shuffled_damage",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "D",
+      "arm": "damage_count_B3R",
+      "request_id": "K1_medium_01",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "damage_count",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "damage_only_B3R",
+      "request_id": "K1_medium_01",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "damage_only",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "shuffled_damage_B3R",
+      "request_id": "K1_medium_01",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "shuffled_damage",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "score_probe_drift_B3R",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "score_probe_drift",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "score_head_cosine_B3R",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "score_head_cosine",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "score_probe_target_cosine_B3R",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "score_probe_target_cosine",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "score_probe_drift_B3R",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "score_probe_drift",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "D",
+      "arm": "score_head_cosine_B3R",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "score_head_cosine",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "D",
+      "arm": "score_probe_target_cosine_B3R",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "score_probe_target_cosine",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "D",
+      "arm": "score_probe_drift_B3R",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "score_probe_drift",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "D",
+      "arm": "score_head_cosine_B3R",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "score_head_cosine",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "D",
+      "arm": "score_probe_target_cosine_B3R",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "score_probe_target_cosine",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "D",
+      "arm": "score_probe_drift_B3R",
+      "request_id": "K1_medium_01",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "score_probe_drift",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "score_head_cosine_B3R",
+      "request_id": "K1_medium_01",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "score_head_cosine",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "score_probe_target_cosine_B3R",
+      "request_id": "K1_medium_01",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "score_probe_target_cosine",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "no_repair",
+      "request_id": "K1_medium_01",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0
+    },
+    {
+      "stage": "D",
+      "arm": "uniform_B3R",
+      "request_id": "K1_medium_01",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "uniform",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "random_B3R",
+      "request_id": "K1_medium_01",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "random",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "count_only_B3R",
+      "request_id": "K1_medium_01",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "count_only",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "D",
+      "arm": "lu_weighted_B3R",
+      "request_id": "K1_medium_01",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "lu_weighted",
+        "budget_multiple": 3,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    }
+  ]
+}

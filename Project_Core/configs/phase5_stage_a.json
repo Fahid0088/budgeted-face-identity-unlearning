@@ -1,0 +1,486 @@
+{
+  "name": "stage_a",
+  "config": "Project_Core/configs/contribution_main.json",
+  "run_cap": 20,
+  "wall_budget_seconds": 3600,
+  "disk_reserve_gib": 5,
+  "entries": [
+    {
+      "stage": "A",
+      "arm": "base",
+      "request_id": "K1_low_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "base",
+      "request_id": "K1_low_01",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "base",
+      "request_id": "K1_medium_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "base",
+      "request_id": "K1_high_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "delta_0.05",
+      "request_id": "K1_low_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "count_aware",
+        "m0": 0.2,
+        "delta": 0.05
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "delta_0.10",
+      "request_id": "K1_low_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "count_aware",
+        "m0": 0.2,
+        "delta": 0.1
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "delta_0.20",
+      "request_id": "K1_low_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "count_aware",
+        "m0": 0.2,
+        "delta": 0.2
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "fixed_m1",
+      "request_id": "K1_low_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "fixed",
+        "m": 1.0
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "aug_base",
+      "request_id": "K1_low_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "forget_aug": true,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "delta_0.05",
+      "request_id": "K1_low_01",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "count_aware",
+        "m0": 0.2,
+        "delta": 0.05
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "delta_0.10",
+      "request_id": "K1_low_01",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "count_aware",
+        "m0": 0.2,
+        "delta": 0.1
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "delta_0.20",
+      "request_id": "K1_low_01",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "count_aware",
+        "m0": 0.2,
+        "delta": 0.2
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "fixed_m1",
+      "request_id": "K1_low_01",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "fixed",
+        "m": 1.0
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "aug_base",
+      "request_id": "K1_low_01",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "forget_aug": true,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "delta_0.10",
+      "request_id": "K1_medium_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "count_aware",
+        "m0": 0.2,
+        "delta": 0.1
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "delta_0.20",
+      "request_id": "K1_medium_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "count_aware",
+        "m0": 0.2,
+        "delta": 0.2
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "fixed_m1",
+      "request_id": "K1_medium_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "fixed",
+        "m": 1.0
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "stage": "A",
+      "arm": "delta_0.20",
+      "request_id": "K1_high_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "count_aware",
+        "m0": 0.2,
+        "delta": 0.2
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ]
+    }
+  ]
+}

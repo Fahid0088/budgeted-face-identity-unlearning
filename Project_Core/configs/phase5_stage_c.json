@@ -1,0 +1,639 @@
+{
+  "name": "stage_c",
+  "config": "Project_Core/configs/contribution_main.json",
+  "run_cap": 40,
+  "wall_budget_seconds": 14400,
+  "disk_reserve_gib": 5,
+  "entries": [
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P10",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 10,
+        "loss": "mse"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P10",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 10,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P10",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 10,
+        "loss": "mse"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P25",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mse"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P25",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P25",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mse"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P99",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 99,
+        "loss": "mse"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P99",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 99,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P99",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 99,
+        "loss": "mse"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mean_P25",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mean"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mean_P25",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mean"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mean_P25",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mean"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mean_P99",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 99,
+        "loss": "mean"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mean_P99",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 99,
+        "loss": "mean"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mean_P99",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 99,
+        "loss": "mean"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "C",
+      "arm": "retained_mean_B25",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "random_cover",
+        "budget": 25,
+        "loss": "mean"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "C",
+      "arm": "retained_mean_B25",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "random_cover",
+        "budget": 25,
+        "loss": "mean"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "C",
+      "arm": "retained_mean_B25",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "random_cover",
+        "budget": 25,
+        "loss": "mean"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "C",
+      "arm": "retained_mean_B99",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "random_cover",
+        "budget": 99,
+        "loss": "mean"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "C",
+      "arm": "retained_mean_B99",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "random_cover",
+        "budget": 99,
+        "loss": "mean"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "C",
+      "arm": "retained_mean_B99",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "retained",
+        "selector": "random_cover",
+        "budget": 99,
+        "loss": "mean"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P25",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mse"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P25",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P25",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mse"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P99",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 99,
+        "loss": "mse"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P99",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 99,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P99",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 99,
+        "loss": "mse"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mean_P25",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mean"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mean_P25",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mean"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mean_P25",
+      "request_id": "K1_high_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mean"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P25",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mse"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P25",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P25",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mse"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P99",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 99,
+        "loss": "mse"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P99",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 99,
+        "loss": "mse"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mse_P99",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 99,
+        "loss": "mse"
+      },
+      "gamma": 1.0
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mean_P25",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mean"
+      },
+      "gamma": 0.01
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mean_P25",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mean"
+      },
+      "gamma": 0.1
+    },
+    {
+      "stage": "C",
+      "arm": "proxy_mean_P25",
+      "request_id": "K1_low_00",
+      "protocol": "shared_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "anchors": {
+        "source": "proxy",
+        "budget": 25,
+        "loss": "mean"
+      },
+      "gamma": 1.0
+    }
+  ]
+}

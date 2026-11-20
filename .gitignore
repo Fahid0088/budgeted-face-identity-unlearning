@@ -41,3 +41,13 @@ Project_Core/scripts/collect_phase0_evidence.py
 Project_Core/scripts/extract_published_reference.py
 Project_Core/scripts/check_project.py
 Project_Core/scripts/verify_setup.py
+
+# Separate SLR coursework: teammate names and IDs, publisher PDFs, prompts
+SLR/
+Project_Core/scripts/slr_*.py
+Project_Core/tests/test_slr.py
+
+# Generated Phase 6 plans list CelebA identity numbers; make_phase6_design.py regenerates them
+Project_Core/configs/phase6_main.json
+Project_Core/configs/phase6_main_reserve1p5.json
+Project_Core/configs/phase6_attack_reruns.json

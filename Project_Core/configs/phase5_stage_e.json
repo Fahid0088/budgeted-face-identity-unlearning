@@ -1,0 +1,184 @@
+{
+  "name": "stage_e",
+  "config": "Project_Core/configs/contribution_main.json",
+  "run_cap": 5,
+  "wall_budget_seconds": 1800,
+  "disk_reserve_gib": 5,
+  "entries": [
+    {
+      "stage": "E",
+      "arm": "rot1_base_low_target_n16",
+      "request_id": "K1_high_01",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ],
+      "rotated_seed42_control": true,
+      "overrides": {
+        "manifest_bundle": "Data/manifests/celeba100_839338933ecdca515e51cb2a9473d6a5390946c3f1898118d06cf6bbca39399a",
+        "bundle_sha256": "839338933ecdca515e51cb2a9473d6a5390946c3f1898118d06cf6bbca39399a",
+        "split_sha256": "b9b8549ac2950c001fe3b8896a0b3ab6c51e6aa04ba1295d9be7d15f35ca19cb",
+        "original_checkpoint": "Runs/original_pilot/20261101T173708415323Z_cosface_seed42_b3d236/checkpoints/epoch_004_step_000280.pt",
+        "original_sha256": "04c2b03b2913172822948706c5c4bb4dc988160d1d6a9a478d1ecdb7cbff189f",
+        "rotation_name": "rot1"
+      }
+    },
+    {
+      "stage": "E",
+      "arm": "rot1_base_medium_target_n16",
+      "request_id": "K1_high_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ],
+      "rotated_seed42_control": true,
+      "overrides": {
+        "manifest_bundle": "Data/manifests/celeba100_839338933ecdca515e51cb2a9473d6a5390946c3f1898118d06cf6bbca39399a",
+        "bundle_sha256": "839338933ecdca515e51cb2a9473d6a5390946c3f1898118d06cf6bbca39399a",
+        "split_sha256": "b9b8549ac2950c001fe3b8896a0b3ab6c51e6aa04ba1295d9be7d15f35ca19cb",
+        "original_checkpoint": "Runs/original_pilot/20261101T173708415323Z_cosface_seed42_b3d236/checkpoints/epoch_004_step_000280.pt",
+        "original_sha256": "04c2b03b2913172822948706c5c4bb4dc988160d1d6a9a478d1ecdb7cbff189f",
+        "rotation_name": "rot1"
+      }
+    },
+    {
+      "stage": "E",
+      "arm": "rot1_base_high_target_n4",
+      "request_id": "K1_low_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ],
+      "rotated_seed42_control": true,
+      "overrides": {
+        "manifest_bundle": "Data/manifests/celeba100_839338933ecdca515e51cb2a9473d6a5390946c3f1898118d06cf6bbca39399a",
+        "bundle_sha256": "839338933ecdca515e51cb2a9473d6a5390946c3f1898118d06cf6bbca39399a",
+        "split_sha256": "b9b8549ac2950c001fe3b8896a0b3ab6c51e6aa04ba1295d9be7d15f35ca19cb",
+        "original_checkpoint": "Runs/original_pilot/20261101T173708415323Z_cosface_seed42_b3d236/checkpoints/epoch_004_step_000280.pt",
+        "original_sha256": "04c2b03b2913172822948706c5c4bb4dc988160d1d6a9a478d1ecdb7cbff189f",
+        "rotation_name": "rot1"
+      }
+    },
+    {
+      "stage": "E",
+      "arm": "rot2_base_low_target_n8",
+      "request_id": "K1_medium_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ],
+      "rotated_seed42_control": true,
+      "overrides": {
+        "manifest_bundle": "Data/manifests/celeba100_640babf59625c0f0cd2212df68e88edfc3cc5594703208a797c157e77e6fb6ce",
+        "bundle_sha256": "640babf59625c0f0cd2212df68e88edfc3cc5594703208a797c157e77e6fb6ce",
+        "split_sha256": "2e552a12619703ee52d5912cf3c0e5460e4e4000a7cab041bf4214434487fb77",
+        "original_checkpoint": "Runs/original_pilot/20261101T174157861175Z_cosface_seed42_7e6657/checkpoints/epoch_012_step_000840.pt",
+        "original_sha256": "7bfbacc5bf77f23124ea862f29b941fa6b4c8fd3e9adac04f73b2f8e369bdd6f",
+        "rotation_name": "rot2"
+      }
+    },
+    {
+      "stage": "E",
+      "arm": "rot2_base_medium_target_n4",
+      "request_id": "K1_low_00",
+      "protocol": "no_pilot",
+      "margin": {
+        "kind": "base",
+        "m0": 0.2
+      },
+      "forget_aug": false,
+      "anchors": {
+        "source": "none"
+      },
+      "gamma": 0.0,
+      "evaluate_steps": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        50,
+        100,
+        250,
+        500
+      ],
+      "rotated_seed42_control": true,
+      "overrides": {
+        "manifest_bundle": "Data/manifests/celeba100_640babf59625c0f0cd2212df68e88edfc3cc5594703208a797c157e77e6fb6ce",
+        "bundle_sha256": "640babf59625c0f0cd2212df68e88edfc3cc5594703208a797c157e77e6fb6ce",
+        "split_sha256": "2e552a12619703ee52d5912cf3c0e5460e4e4000a7cab041bf4214434487fb77",
+        "original_checkpoint": "Runs/original_pilot/20261101T174157861175Z_cosface_seed42_7e6657/checkpoints/epoch_012_step_000840.pt",
+        "original_sha256": "7bfbacc5bf77f23124ea862f29b941fa6b4c8fd3e9adac04f73b2f8e369bdd6f",
+        "rotation_name": "rot2"
+      }
+    }
+  ]
+}

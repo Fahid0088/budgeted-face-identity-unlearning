@@ -1,0 +1,27 @@
+{
+  "name": "stage0_regression",
+  "config": "Project_Core/configs/contribution_main.json",
+  "run_cap": 2,
+  "wall_budget_seconds": 900,
+  "disk_reserve_gib": 5,
+  "entries": [
+    {
+      "stage": "0",
+      "arm": "regression_base_no_pilot",
+      "request_id": "K1_low_00",
+      "protocol": "no_pilot",
+      "margin": {"kind": "base", "m0": 0.2},
+      "anchors": {"source": "none"},
+      "gamma": 0.0
+    },
+    {
+      "stage": "0",
+      "arm": "regression_uniform_b3",
+      "request_id": "K1_medium_00",
+      "protocol": "shared_pilot",
+      "margin": {"kind": "base", "m0": 0.2},
+      "anchors": {"source": "retained", "selector": "uniform", "budget_multiple": 3, "loss": "mse"},
+      "gamma": 0.1
+    }
+  ]
+}

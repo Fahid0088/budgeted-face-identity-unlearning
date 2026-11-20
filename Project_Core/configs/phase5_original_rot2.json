@@ -1,0 +1,71 @@
+{
+  "classification": "phase5_count_control_rot2",
+  "stage": "pilot",
+  "seed": 42,
+  "device": "cuda",
+  "threads": 4,
+  "manifest_bundle": "Data/manifests/celeba100_640babf59625c0f0cd2212df68e88edfc3cc5594703208a797c157e77e6fb6ce",
+  "image_root": "Data/raw/img_align_celeba",
+  "condition": "imbalanced",
+  "initialization": {
+    "kind": "VGGFACE2_FACENET",
+    "artifact": "Project_Core/artifacts/pretrained/20180402-114759-vggface2.pt",
+    "sha256": "281cebca8662831adb987a874bdcb36e73f5b1c6dc5ee5878f305e985625d99b"
+  },
+  "model": {
+    "architecture": "inception_resnet_v1",
+    "embedding_dim": 512,
+    "classes": 100,
+    "objective": "cosface",
+    "scale": 32.0,
+    "margin": 0.2,
+    "dropout": 0.1
+  },
+  "preprocessing": {
+    "image_size": 160,
+    "geometry": "center_square_then_resize",
+    "interpolation": "bilinear",
+    "antialias": true,
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5019607843137255,
+      0.5019607843137255,
+      0.5019607843137255
+    ],
+    "train_horizontal_flip": 0.5,
+    "additional_landmark_alignment": false
+  },
+  "training": {
+    "epochs": 12,
+    "batch_size": 16,
+    "workers": 0,
+    "optimizer": "sgd",
+    "backbone_lr": 1e-05,
+    "head_lr": 0.01,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 1,
+    "scheduler": "linear_after_warmup",
+    "amp": true,
+    "amp_initial_scale": 1024.0,
+    "gradient_clip_norm": 10.0,
+    "fail_nonfinite": true,
+    "checkpoint_every_epochs": 5,
+    "evaluate_every_epochs": 1,
+    "batchnorm_policy": "eval"
+  },
+  "selection": {
+    "primary": "minimum_group_validation_map",
+    "ties": [
+      "overall_validation_macro_map",
+      "earliest_epoch"
+    ]
+  },
+  "gate_file": "Project_Core/configs/original_validation_gate.json",
+  "allow_test": false,
+  "protocol_lock": "Project_Guides/phase02_training_lock.json"
+}
