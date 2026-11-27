@@ -1,0 +1,20 @@
+selection_rule,claim,tier,n,mean,lower_bound,threshold
+frozen,C1_real_B25,"primary cells, validation",40,0.035755238976456896,0.032252944610683315,0.01
+frozen,C1_proxy_P25,"primary cells, validation",43,0.03446061849388035,0.031055916347129,0.01
+frozen,C2_real_B25_vs_uniform_B3R,"primary cells, validation",38,-0.0076111798115879375,-0.010729997595893426,-0.01
+frozen + Phase 5 carried gamma,C2_real_B25_vs_uniform_B3R,primary validation + 6 development requests (validation),44,-0.007225564382735037,-0.010026134598078376,-0.01
+Phase 5 carried gamma,C2_real_B25_vs_uniform_B3R,development only (validation),6,-0.004783333333333333,-0.009066666666666667,-0.01
+frozen,C3_proxy_P25_vs_real_B25,"primary cells, validation",40,-0.0005092645365432303,-0.002661986063388129,-0.01
+frozen,C3_proxy_P25_vs_uniform_B3R,"primary cells, validation",40,-0.007366292013570319,-0.009842129305880158,-0.01
+frozen + Phase 5 carried gamma,C3_proxy_P25_vs_uniform_B3R,primary validation + 6 development requests (validation),46,-0.006711993055278538,-0.009101837329858167,-0.01
+Phase 5 carried gamma,C3_proxy_P25_vs_uniform_B3R,development only (validation),6,-0.00235,-0.008950000000000001,-0.01
+extended_queries,C1_real_B25,"primary cells, validation",40,0.03502093721788061,0.03154789138610143,0.01
+extended_queries,C1_proxy_P25,"primary cells, validation",42,0.033749049242664926,0.03019739317332079,0.01
+extended_queries,C2_real_B25_vs_uniform_B3R,"primary cells, validation",37,-0.008479966412376874,-0.01115516053192153,-0.01
+extended_queries,C3_proxy_P25_vs_real_B25,"primary cells, validation",40,-0.00040458886808126816,-0.002214707078402665,-0.01
+extended_queries,C3_proxy_P25_vs_uniform_B3R,"primary cells, validation",38,-0.008517861997193808,-0.010655523218981815,-0.01
+centered,C1_real_B25,"primary cells, validation",45,0.036354717895072663,0.03305166445544765,0.01
+centered,C1_proxy_P25,"primary cells, validation",46,0.03456713712775982,0.031114377176111926,0.01
+centered,C2_real_B25_vs_uniform_B3R,"primary cells, validation",44,-0.006707874596153702,-0.009083362345974363,-0.01
+centered,C3_proxy_P25_vs_real_B25,"primary cells, validation",45,-0.0014024581457042723,-0.0029444650404182185,-0.01
+centered,C3_proxy_P25_vs_uniform_B3R,"primary cells, validation",44,-0.008118294340610859,-0.010190637697668077,-0.01

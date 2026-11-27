@@ -1,0 +1,45 @@
+{
+ "reproduces_phase6_claims_json": true,
+ "endpoints_frozen_rule": {
+  "pooled": {
+   "E1": true,
+   "E2": false,
+   "E3": false
+  },
+  "high": {
+   "E1": true,
+   "E2": false,
+   "E3": false
+  },
+  "medium": {
+   "E1": true,
+   "E2": true,
+   "E3": true
+  },
+  "low": {
+   "E1": true,
+   "E2": false,
+   "E3": false
+  }
+ },
+ "gatekeeping_pooled": [
+  {
+   "endpoint": "E1",
+   "frozen_rule_pass": true,
+   "tested_confirmatory": true,
+   "confirmed": true
+  },
+  {
+   "endpoint": "E2",
+   "frozen_rule_pass": false,
+   "tested_confirmatory": true,
+   "confirmed": false
+  },
+  {
+   "endpoint": "E3",
+   "frozen_rule_pass": false,
+   "tested_confirmatory": false,
+   "confirmed": false
+  }
+ ]
+}

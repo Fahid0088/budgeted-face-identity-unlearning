@@ -6,7 +6,7 @@ When a face model is told to forget one person, retrieval for everyone else gets
 
 ## Status
 
-**Work in progress. The proposed allocator has not been run, so this repository contains no result for it.**
+The original question (damage-guided allocation) was tested and **failed** in Phase 5 and again on unseen data in Phase 6. The study then tested a narrower question: how few repair images face-retrieval unlearning needs.
 
 | Phase | Work | State |
 |---|---|---|
@@ -14,10 +14,32 @@ When a face model is told to forget one person, retrieval for everyone else gets
 | 2 | Original FaceNet model, 3 training seeds | Complete |
 | 3 | Disp and HardDisp versus Gradient Ascent and Random Labeling | Complete as a reduced-compute adaptation, not a numeric reproduction of the source paper |
 | 4 | Retention baselines under exact image budgets | Complete, validation only, one original seed |
-| 5 | Damage-probe validity and allocation pilot | Next |
-| 6–8 | Paired experiments, analysis, manuscript | Not started |
+| 5 | Four hypotheses on development data; method frozen | Complete: H_B and H_C pass, H_A and H_D fail |
+| 6 | Confirmation on 51 unseen target cells, 6 original models, sealed test | Complete: 924 runs, 53.8 GPU hours |
+| 7 | Pre-registered statistics, sensitivity analyses, figures | Complete |
+| 8 | Manuscript and reproducibility package | In progress |
 
-## Measured results so far
+## Confirmatory results (Phases 6–7, sealed test, read once)
+
+One target identity on one original model is the unit. Bounds are one-sided 95% bootstrap bounds over 51 target cells.
+
+| Claim | Result |
+|---|---|
+| 25 real or 25 proxy anchor images raise retained mAP over no repair | **Supported**: +0.037 (bound +0.034, n = 40) and +0.036 (bound +0.033, n = 43), in every stratum |
+| 25 real anchors are non-inferior to 297 uniformly allocated ones (margin 0.01, two thirds matched) | **Not supported** pooled: matched 31/51. High-count targets trail by 0.012; medium passes |
+| Proxy anchors are non-inferior to real ones and to 297 | **Not supported** pooled (matching); P25 − B25 = −0.0004 where both are feasible |
+| Small anchors do not forget worse than 297 | **Supported** (all upper bounds at most +0.021, against a +0.05 margin) |
+| Damage-guided allocation beats count-only and shuffled allocation | **Not supported** (upper bounds +0.0012 and +0.0019, against the +0.005 effect) |
+
+Caveats that belong with these numbers:
+- Against a cached Original gallery, anchored repair raises the forgotten person's mAP by 0.13.
+- Low-count targets forget worse when anchored.
+- 100 relearning steps on retained data bring forgotten mAP back to 0.38–0.44.
+- Retraining without the target leaves it at 0.914, against 0.917 for the Original. So this is identity suppression, not removal.
+
+Details: [results report](Docs/results_report.md), [publishability assessment](Docs/publishability_assessment.md), [reproducibility](Docs/REPRODUCIBILITY.md), [Phase 6–7 tables and figures](Results/README.md).
+
+## Earlier results (Phases 3–4)
 
 All values are fractions, from real CelebA runs on an RTX 4050 laptop.
 

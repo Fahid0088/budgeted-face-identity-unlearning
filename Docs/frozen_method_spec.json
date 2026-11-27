@@ -1,0 +1,187 @@
+{
+  "phase": 5,
+  "frozen_on": "2026-11-02",
+  "frozen_before": "Any Phase 6 run and any contribution test read",
+  "decision": {
+    "table_row": "H_B and/or H_C pass: Phase 6 confirms retained-data saturation and how few images are needed",
+    "status": "go, with narrowed claims",
+    "why_narrowed": "Both tested arms failed the saved Stage F carry-over rule. Phase 5 does not show that B25 or P25 match uniform B3R. Phase 6 treats that as an open question and may answer no."
+  },
+  "method": {
+    "objective": "HardDisp + gamma * mean squared L2 between current and Original normalized embeddings of the anchor batch",
+    "primary_arms": {
+      "real_B25": {
+        "anchor_source": "retained training images",
+        "budget": "B=25 unique retained images",
+        "selector": "seeded identity shuffle, first 25 identities, one random image each (random_cover)",
+        "needs_per_identity_probe": false
+      },
+      "proxy_P25": {
+        "anchor_source": "CelebA identities outside the 100, one image each, from the proxy pool",
+        "budget": "B=0 retained, P=25 proxy, charged on a separate ledger",
+        "selector": "seeded draw from the pool",
+        "draw_change_for_phase6": "In Phase 5 every P25 run used the same 25 images, because the proxy seed did not depend on the request. Phase 6 derives the draw from the request, so each target gets its own. This is untested on development data and is declared here."
+      }
+    },
+    "protocol": {
+      "kind": "shared_pilot",
+      "pilot_steps": 20,
+      "post_pilot_updates": 480,
+      "total_updates": 500,
+      "note": "No-pilot versions of B25 and P25 were never run. See secondary_arms."
+    },
+    "training": {
+      "margin": 0.2,
+      "margin_rule": "fixed base margin; the count-aware rule failed and is not part of the method",
+      "forget_batch_size": "32, capped at the target's distinct images",
+      "retain_batch_size": 16,
+      "optimizer": "SGD",
+      "lr": 0.0001,
+      "momentum": 0.9,
+      "weight_decay": 0.0005,
+      "scheduler": "constant",
+      "amp": true,
+      "amp_initial_scale": 1024.0,
+      "head": "frozen",
+      "batchnorm": "running buffers frozen, affine trainable",
+      "dropout": "off",
+      "unlearning_seed": 43001,
+      "selection_seed": 44002,
+      "retained_sampling_seed": 44003,
+      "proxy_seed": 45003,
+      "forget_augmentation": "none"
+    },
+    "inputs": {
+      "base_bundle_sha256": "5579340b202fd4d0ba21e3cf33b5657c08db6eb14463bd0251d8e406f5d0dcac",
+      "extended_validation_bundle_sha256": "fde75ad16323389b8505dbebeec01e8252a2a527a71360b36c6620cecb587149",
+      "sealed_test_bundle_sha256": "fdf2cc83830e79166db7566e69af8e0247d205a25ce8a9def388f84a74ea9b10",
+      "extended_validation_rows": {"distractors": 2000, "extra_query_candidates": 843, "unseen": 800, "proxy_pool": 400},
+      "rotated_bundles": {
+        "rot1": "839338933ecdca515e51cb2a9473d6a5390946c3f1898118d06cf6bbca39399a",
+        "rot2": "640babf59625c0f0cd2212df68e88edfc3cc5594703208a797c157e77e6fb6ce"
+      },
+      "development_original_sha256": "98812e3284495b030e4c52e9130ec45a5223a84dfe88f36c5f0b1a4a95319391",
+      "stage_e_originals": {
+        "rot1": "Runs/original_pilot/20261101T173708415323Z_cosface_seed42_b3d236",
+        "rot2": "Runs/original_pilot/20261101T174157861175Z_cosface_seed42_7e6657",
+        "balanced": "Runs/original_pilot/20261101T174650422826Z_cosface_seed42_ca4275"
+      }
+    }
+  },
+  "search_rule": {
+    "gamma_grid": [0.01, 0.1, 1.0],
+    "scope": "Run the full grid for every arm on every target and model. Do not carry gamma across requests: Stage F showed that fails.",
+    "selection": "Highest retained macro mAP among feasible candidates, tie to smaller gamma, endpoint 500, raw view, validation only. Phase 4 rule, unchanged.",
+    "feasible_vs_no_repair": {"forgotten_map": 0.05, "forgotten_rank1": 0.25, "forgotten_compactness": 0.10},
+    "pairwise_match": {"forgotten_map": 0.05, "forgotten_rank1": 0.25, "forgotten_compactness": 0.10},
+    "no_feasible_candidate": "Report the cell as missing, count it against the arm and never impute. Do not widen the grid.",
+    "declared_sensitivities": [
+      "Selection repeated with extended-query mAP and Rank-1 in place of the 4-query values. Written after Stage F, reported beside the primary result and never in place of it.",
+      "Selection repeated in the gallery-centered view."
+    ]
+  },
+  "confirmatory_claims": {
+    "unit": "Target identity on one original model. Selector and proxy draws are not independent models.",
+    "evidence": "Primary cells only. Development cells (seed 42, repetitions 00 and 01) are reported separately and never pooled.",
+    "statistics": "One-sided 95% paired bounds, with bootstrap over targets. Report pooled and per stratum. A claim covers only the strata that pass.",
+    "C1_repair_gain": {
+      "statement": "real_B25 and proxy_P25 each improve retained mAP over no repair",
+      "pass": "Lower bound of the paired gain is at least +0.01",
+      "development_values": {"real_B25_mean": 0.0304, "real_B25_range": [0.0207, 0.0425], "proxy_P25_mean": 0.0329, "proxy_P25_range": [0.0202, 0.0538]}
+    },
+    "C2_saturation": {
+      "statement": "real_B25 is non-inferior to uniform B3R on retained mAP",
+      "pass": "Lower bound of (B25 - uniform B3R) is above -0.01, and at least two thirds of selected pairs in that stratum meet pairwise_match",
+      "development_values": {"mean": -0.0048, "by_request_at_carried_gamma": {"K1_high_00": -0.0099, "K1_high_01": -0.0154, "K1_medium_00": -0.0030, "K1_medium_01": -0.0019, "K1_low_00": -0.0001, "K1_low_01": 0.0016}},
+      "expected_risk": "The high stratum is likely to fail. That would be a valid and reportable result."
+    },
+    "C3_proxy": {
+      "statement": "proxy_P25 is non-inferior to real_B25 and to uniform B3R on retained mAP, with zero retained training images",
+      "pass": "Lower bound above -0.01 against each, with the same matching condition as C2",
+      "development_values": {"mean_vs_uniform": -0.0023, "mean_vs_real_B25": 0.0024, "by_request_vs_uniform": {"K1_high_00": -0.0094, "K1_high_01": -0.0177, "K1_medium_00": 0.0077, "K1_medium_01": 0.0094, "K1_low_00": -0.0006, "K1_low_01": -0.0035}},
+      "expected_risk": "On medium requests part of the gain came with weaker forgetting. C4 tests this directly."
+    },
+    "C4_forgetting_not_worse": {
+      "statement": "Small-anchor repair does not forget worse than uniform B3R",
+      "pass": "Upper bound of (arm - uniform B3R) is at most +0.05, on extended forgotten mAP in raw and in centered views",
+      "why_extended": "From development SDs, 12 targets would resolve about 0.058 on 4-query mAP and about 0.021 on extended mAP. A 0.05 tolerance is not testable on 4 queries.",
+      "also_report": "4-query mAP, Rank-1 and compactness, and every attack in Phase 6"
+    }
+  },
+  "claim_limits": [
+    "Identity suppression on this benchmark. Not certified removal, not privacy, not demographic fairness.",
+    "proxy_P25 needs zero retained training images but needs other people's face images. It is not data-free.",
+    "Original retrieval is high for these identities before fine-tuning, and pretraining exposure of the target is unknown.",
+    "Low-count forgetting is weak in absolute terms. No statement that low-count targets are forgotten.",
+    "Novelty of proxy anchors is not established. OrthoGrad is a close lead and Phase 8 must read it from the primary text.",
+    "Results apply to FaceNet on CelebA at K=1 unless a secondary set supports more."
+  ],
+  "controls": {
+    "required": ["Original", "no repair", "uniform B3R", "Lu-inspired B3R, labeled as an adaptation", "retraining without the target", "full retain, outside the budget league", "no-pilot uniform B3R"],
+    "gamma": "Same grid and same rule as the primary arms"
+  },
+  "confirmed_comparators_for_negative_reporting": {
+    "arms": ["damage_count B3R", "count_only B3R", "shuffled_damage B3R"],
+    "reason": "H_D failed. These report that measured negative on unseen data. They are not proposed methods.",
+    "pass_rule_if_tested": "The saved H_D rule with 0.005 at matched forgetting"
+  },
+  "secondary_arms": {
+    "order_to_cut_first": ["K10 bridge", "K5", "budget ladder", "proxy draw repeats", "no-pilot small anchors"],
+    "no_pilot_small_anchors": "B25 and P25 without the pilot, because no method now needs the pilot and no-pilot uniform forgot better on all 3 Stage F requests",
+    "proxy_draw_repeats": "Two more P25 draws at the selected gamma, because Phase 5 used one draw",
+    "budget_ladder": "B10, B50, B99 under the same rule",
+    "K5": "At the middle budget",
+    "K10": "Source-like bridge, separately declared"
+  },
+  "excluded": {
+    "count_aware_margin": "H_A failed. Every delta and m=1 gave identical endpoints.",
+    "damage_allocation_as_method": "H_D failed.",
+    "augmentation_plus_proxy": "Post hoc lead on K1_low_00 only, not K1_low_01. Not confirmable here without a new development question.",
+    "mean_only_anchors": "Failed its separate rule."
+  },
+  "target_count": {
+    "decision": "12 new targets per stratum, 36 in total, 4 per stratum on each of original seeds 42, 123 and 2026, plus repetition 02 on seed 42",
+    "availability": "Low has 20 identities, of which 3 are used by repetitions 00 to 02, leaving 17. So 18 per stratum is not possible with disjoint targets.",
+    "basis": "Six development requests at carried gamma, one model. Run phase5_freeze_inputs. Model-to-model variance is not included, so these are estimates.",
+    "retained_map": {
+      "B25_minus_uniform": {"paired_sd": 0.0065, "within_stratum_sd": 0.0024, "sd_upper_80": 0.0095, "targets_for_0.01": 5, "targets_for_0.01_upper_sd": 8, "targets_for_0.005": 13, "detectable_at_9": 0.0087, "detectable_at_12": 0.0073, "detectable_at_36": 0.0040},
+      "P25_minus_uniform": {"paired_sd": 0.0103, "within_stratum_sd": 0.0036, "sd_upper_80": 0.0150, "targets_for_0.01": 9, "targets_for_0.01_upper_sd": 16, "targets_for_0.005": 28, "detectable_at_9": 0.0138, "detectable_at_12": 0.0116, "detectable_at_36": 0.0064},
+      "P25_minus_B25": {"paired_sd": 0.0069, "within_stratum_sd": 0.0022, "sd_upper_80": 0.0101, "detectable_at_12": 0.0078, "detectable_at_36": 0.0043}
+    },
+    "extended_forgotten_map": {
+      "B25_minus_uniform": {"paired_sd": 0.0190, "sd_upper_80": 0.0278, "detectable_at_12": 0.0215},
+      "P25_minus_uniform": {"paired_sd": 0.0170, "sd_upper_80": 0.0248, "detectable_at_12": 0.0191}
+    },
+    "four_query_forgotten_map": {
+      "B25_minus_uniform": {"paired_sd": 0.0514, "sd_upper_80": 0.0751, "detectable_at_12": 0.0579},
+      "P25_minus_uniform": {"paired_sd": 0.0527, "sd_upper_80": 0.0769, "detectable_at_12": 0.0593}
+    },
+    "formula": "One-sided alpha 0.05, power 0.80, (t(.95,n-1)+t(.80,n-1))*sd/sqrt(n). Detectable values use sd_upper_80. These are approximations for planning.",
+    "what_12_can_show": "At 12 per stratum, the smallest effect resolved at the cautious SD is 0.0073 for B25 and 0.0116 for P25. P25 at the 0.01 margin is borderline in a single stratum and adequate pooled."
+  },
+  "phase6_cost_inputs": {
+    "measured": {"mean_wall_seconds_per_run_stage_f": 204, "range_wall_seconds_stage_f": [133, 256], "mean_mb_per_run_without_checkpoint": 7.6, "peak_reserved_gib": 0.92, "free_disk_gib_2026_11_02": 28.5, "original_training_seconds": [208, 276]},
+    "runs_per_primary_cell": 13,
+    "estimate_only": {
+      "primary_cells": 39,
+      "rotated_and_balanced_cells": 12,
+      "primary_gpu_hours": 40,
+      "with_damage_comparators_and_secondaries_excluding_K5_K10_and_attacks_hours": 60,
+      "approximate_disk_gib": 8.2
+    },
+    "note": "Phase 6 must measure a pilot first. Saving a 90 MB checkpoint for every selected endpoint would use about 14 GiB, so write sealed test embeddings during the run or rerun deterministically."
+  },
+  "search_history": {
+    "runs": {"stage_0": 2, "A": 20, "B": 45, "C": 39, "D": 32, "E_unlearning": 5, "E_originals": 3, "F": 21, "total_including_originals": 167, "cap": 181},
+    "hypotheses": {
+      "H_A": {"verdict": "fail", "analysis": "Runs/contribution_analysis/20261101T180353779130Z_phase5_analysis_A_52c8c0"},
+      "H_B": {"verdict": "pass", "strong_reading": true, "strong_reading_fixed_after_results": true, "requests_passing": 3, "smallest_passing": {"K1_medium_00": 10, "K1_low_00": 10, "K1_high_00": 50}, "analysis": "Runs/contribution_analysis/20261101T134405179001Z_phase5_analysis_B_3bfd5d"},
+      "H_C": {"verdict": "pass", "requests_passing": ["K1_high_00", "K1_medium_00"], "not_evaluable": ["K1_low_00"], "analysis": "Runs/contribution_analysis/20261101T154400805956Z_phase5_analysis_C_913434"},
+      "H_D": {"verdict": "fail", "analysis": "Runs/contribution_analysis/20261101T173538076632Z_phase5_analysis_D_299317"},
+      "stage_E": {"verdict": "descriptive", "analysis": "Runs/contribution_analysis/20261101T180310774566Z_phase5_analysis_E_0740c1"},
+      "stage_F": {"verdict": "neither arm survives the saved rule, 0 of 3 requests each", "analysis": "Runs/contribution_analysis/20261101T191537777672Z_phase5_analysis_F_7ece57", "diagnostic": "Runs/contribution_analysis/20261101T192549725590Z_phase5_freeze_inputs_3c5f18"}
+    },
+    "changes_during_search": "Project_Guides/phase05_run_plan.json change_log",
+    "carried_gamma_tested_in_stage_f": {"proxy_P25": {"high": 1.0, "medium": 1.0, "low": 0.01}, "real_B25": {"high": 1.0, "medium": 0.1, "low": 0.01}, "uniform_and_lu_B3R": {"high": 1.0, "medium": 0.1, "low": 0.01}}
+  }
+}

@@ -1,0 +1,667 @@
+[
+ {
+  "source": "Runs/phase6_test_release/20261119T175658440747Z_release/test_endpoints.csv",
+  "source_sha256": "ecfdcfb6fa2b6332e43d102450b05156a7468ef78c04fad0cecc63b55281ca8d",
+  "copy": "Results/phase6/test_endpoints.csv",
+  "copy_sha256": "ecfdcfb6fa2b6332e43d102450b05156a7468ef78c04fad0cecc63b55281ca8d",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase6_test_release/20261119T175658440747Z_release/claims.json",
+  "source_sha256": "e4474ddb90a3ab0d22705354b00cfa9806abd6dc7854a85fc2f59f0399b7097d",
+  "copy": "Results/phase6/claims.json",
+  "copy_sha256": "e4474ddb90a3ab0d22705354b00cfa9806abd6dc7854a85fc2f59f0399b7097d",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase6_test_release/20261119T175658440747Z_release/release_manifest.json",
+  "source_sha256": "5d7fde4c394e56f970fe9e7a7f299ec4139e9cde4b64ca127c180cee3abd2465",
+  "copy": "Results/phase6/release_manifest.json",
+  "copy_sha256": "5d7fde4c394e56f970fe9e7a7f299ec4139e9cde4b64ca127c180cee3abd2465",
+  "note": ""
+ },
+ {
+  "source": "Runs/contribution_analysis/phase06_validation_endpoints.csv",
+  "source_sha256": "8c0d172543e51625282154f6390643efb000506fe513faee8f8c869ca838391c",
+  "copy": "Results/phase6/validation_endpoints.csv",
+  "copy_sha256": "8c0d172543e51625282154f6390643efb000506fe513faee8f8c869ca838391c",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase6_attacks/20261119T184421182882Z_validation/attacks.csv",
+  "source_sha256": "bf6336042c9cf4fd5f5a71335c09937f17b190f04ad5e4d6ab9cea9aba0950d5",
+  "copy": "Results/phase6/attacks_validation.csv",
+  "copy_sha256": "bf6336042c9cf4fd5f5a71335c09937f17b190f04ad5e4d6ab9cea9aba0950d5",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase6_attacks/20261119T184606156561Z_test/attacks.csv",
+  "source_sha256": "820da437ac1ac9723acacce30a0c17546578b5f823b8d46e71bb942ca86d31cc",
+  "copy": "Results/phase6/attacks_test.csv",
+  "copy_sha256": "820da437ac1ac9723acacce30a0c17546578b5f823b8d46e71bb942ca86d31cc",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/allocations_by_group.csv",
+  "source_sha256": "fc5d0d799ee8261e909242c56d8a60c5d02319c938692056ef8c3bf2be6776aa",
+  "copy": "Results/phase7/tables/allocations_by_group.csv",
+  "copy_sha256": "fc5d0d799ee8261e909242c56d8a60c5d02319c938692056ef8c3bf2be6776aa",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/attacks_all.csv",
+  "source_sha256": "817f02a6eac8836f209bd9f13d1fb53e71cb81aee4920c2d7b50b9383787d6c4",
+  "copy": "Results/phase7/tables/attacks_all.csv",
+  "copy_sha256": "817f02a6eac8836f209bd9f13d1fb53e71cb81aee4920c2d7b50b9383787d6c4",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/attacks_by_method.csv",
+  "source_sha256": "68d35bc02b13740996f6c9e3539ae5c5d0a450ce422e1040720ddeb9d0d6c445",
+  "copy": "Results/phase7/tables/attacks_by_method.csv",
+  "copy_sha256": "68d35bc02b13740996f6c9e3539ae5c5d0a450ce422e1040720ddeb9d0d6c445",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/claims_sensitivity.csv",
+  "source_sha256": "7a70582542e27aeae7a8799e53ad8c21a688c0687b32374a3f2f2cb2d06457f9",
+  "copy": "Results/phase7/tables/claims_sensitivity.csv",
+  "copy_sha256": "7a70582542e27aeae7a8799e53ad8c21a688c0687b32374a3f2f2cb2d06457f9",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/claims_to_evidence.csv",
+  "source_sha256": "a43df955850b3d1fb2c0b3529ceb6906a46280aa6041c9661e95a3373ca0ba4f",
+  "copy": "Results/phase7/tables/claims_to_evidence.csv",
+  "copy_sha256": "a43df955850b3d1fb2c0b3529ceb6906a46280aa6041c9661e95a3373ca0ba4f",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/compute_by_arm.csv",
+  "source_sha256": "b97baad879cc341ff7647c46fe65bbd4aa6df63f6558aa558eba4ed65511ce74",
+  "copy": "Results/phase7/tables/compute_by_arm.csv",
+  "copy_sha256": "b97baad879cc341ff7647c46fe65bbd4aa6df63f6558aa558eba4ed65511ce74",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/compute_by_run.csv",
+  "source_sha256": "890d3dbdf968c4f678ab4498748de28023f6d56edaa85227bb4a493c4160c374",
+  "copy": "Results/phase7/tables/compute_by_run.csv",
+  "copy_sha256": "890d3dbdf968c4f678ab4498748de28023f6d56edaa85227bb4a493c4160c374",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/count_groups_test.csv",
+  "source_sha256": "e60a03078882a6d0d764d7cf1b06f7751f274ec94aead8e7e359713d5e3b8f1e",
+  "copy": "Results/phase7/tables/count_groups_test.csv",
+  "copy_sha256": "e60a03078882a6d0d764d7cf1b06f7751f274ec94aead8e7e359713d5e3b8f1e",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/covered_uncovered_validation.csv",
+  "source_sha256": "57b1f857e96eb178b657c30fd74b3a32713a721c5dddc135742a56eb32ff885e",
+  "copy": "Results/phase7/tables/covered_uncovered_validation.csv",
+  "copy_sha256": "57b1f857e96eb178b657c30fd74b3a32713a721c5dddc135742a56eb32ff885e",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/exploratory_contrasts.csv",
+  "source_sha256": "506c4a36f58be55c830fb64989bf7952380f49cdb5b03b0e622a5d5d1a9bf6a6",
+  "copy": "Results/phase7/tables/exploratory_contrasts.csv",
+  "copy_sha256": "506c4a36f58be55c830fb64989bf7952380f49cdb5b03b0e622a5d5d1a9bf6a6",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/h_d_comparators.csv",
+  "source_sha256": "51d9c1bde1bd7bf3c9641aee9b48860d379732c788a0a56e2c7ca60665a856b4",
+  "copy": "Results/phase7/tables/h_d_comparators.csv",
+  "copy_sha256": "51d9c1bde1bd7bf3c9641aee9b48860d379732c788a0a56e2c7ca60665a856b4",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/input_hashes.csv",
+  "source_sha256": "27ec11083ffd59a94dd597d5b471d24a8182dd1d14e48cc01f181934f7e15247",
+  "copy": "Results/phase7/tables/input_hashes.csv",
+  "copy_sha256": "27ec11083ffd59a94dd597d5b471d24a8182dd1d14e48cc01f181934f7e15247",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/master_test.csv",
+  "source_sha256": "4426415236e3af08125f0193588365a32dd6419dbf531a60ced1306f419fdb15",
+  "copy": "Results/phase7/tables/master_test.csv",
+  "copy_sha256": "4426415236e3af08125f0193588365a32dd6419dbf531a60ced1306f419fdb15",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/paired_test.csv",
+  "source_sha256": "a4e9a401c7fee08a466a411f2c5ac422af535fdf153b9c672173d8690a788d7f",
+  "copy": "Results/phase7/tables/paired_test.csv",
+  "copy_sha256": "a4e9a401c7fee08a466a411f2c5ac422af535fdf153b9c672173d8690a788d7f",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/per_group_test.csv",
+  "source_sha256": "55e856c922001405ed2a9d7dc8834986ec9adf5368da0062d1e8aba1b2f54241",
+  "copy": "Results/phase7/tables/per_group_test.csv",
+  "copy_sha256": "55e856c922001405ed2a9d7dc8834986ec9adf5368da0062d1e8aba1b2f54241",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/reference_panel_published.csv",
+  "source_sha256": "fbf41819b9f97293afd470677fd801796ed9f3a7be19a06824bbc35f74ded273",
+  "copy": "Results/phase7/tables/reference_panel_published.csv",
+  "copy_sha256": "fbf41819b9f97293afd470677fd801796ed9f3a7be19a06824bbc35f74ded273",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/registry_only.csv",
+  "source_sha256": "121cd88342baaccfd9049b1f5727df9dd03801568e1599ed428acf40cc4a45a1",
+  "copy": "Results/phase7/tables/registry_only.csv",
+  "copy_sha256": "121cd88342baaccfd9049b1f5727df9dd03801568e1599ed428acf40cc4a45a1",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/shared_shift_test.csv",
+  "source_sha256": "cb5e7fc7f6e8719a4b8944e9185218d39d069594cc81662cdc53a31e6fbe96de",
+  "copy": "Results/phase7/tables/shared_shift_test.csv",
+  "copy_sha256": "cb5e7fc7f6e8719a4b8944e9185218d39d069594cc81662cdc53a31e6fbe96de",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/test_tolerance_check.csv",
+  "source_sha256": "504b79efdf1e7e0bba0606e50f89a4befcbc7ecb3d2b01a020c599bc0fbfde1e",
+  "copy": "Results/phase7/tables/test_tolerance_check.csv",
+  "copy_sha256": "504b79efdf1e7e0bba0606e50f89a4befcbc7ecb3d2b01a020c599bc0fbfde1e",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/trajectories_selected_validation.csv",
+  "source_sha256": "c9899b8a3945fc74e79ad21801d26d9fcf33eae80bee64f5524b6e2381ca253d",
+  "copy": "Results/phase7/tables/trajectories_selected_validation.csv",
+  "copy_sha256": "c9899b8a3945fc74e79ad21801d26d9fcf33eae80bee64f5524b6e2381ca253d",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/validation_near_ties.csv",
+  "source_sha256": "5397c31218fc97f178680d92f18967c1de526c27c63c11bd1c8487247cc5a8b3",
+  "copy": "Results/phase7/tables/validation_near_ties.csv",
+  "copy_sha256": "5397c31218fc97f178680d92f18967c1de526c27c63c11bd1c8487247cc5a8b3",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/validation_selection_sensitivity.csv",
+  "source_sha256": "867da40930cf58406ed07d08dd076d327d1ba29c5ec25b4767797beef5ac134a",
+  "copy": "Results/phase7/tables/validation_selection_sensitivity.csv",
+  "copy_sha256": "867da40930cf58406ed07d08dd076d327d1ba29c5ec25b4767797beef5ac134a",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/validation_tier_contrasts.csv",
+  "source_sha256": "ee97fcc1c6825d803c2dddf2ffcd8d308dc10ef7cffbd4ad891c682fccabff32",
+  "copy": "Results/phase7/tables/validation_tier_contrasts.csv",
+  "copy_sha256": "ee97fcc1c6825d803c2dddf2ffcd8d308dc10ef7cffbd4ad891c682fccabff32",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/tables/zero_loss_by_n.csv",
+  "source_sha256": "1dc8146ee06405e20fbbf2699a28b7dc69b60cab6c3b53088c1bbe549992b332",
+  "copy": "Results/phase7/tables/zero_loss_by_n.csv",
+  "copy_sha256": "1dc8146ee06405e20fbbf2699a28b7dc69b60cab6c3b53088c1bbe549992b332",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/stats/inputs.json",
+  "source_sha256": "f9ea77a05fd9da72a0769fb951da497d4e6a1b55780359fbc67ece05af69a087",
+  "copy": "Results/phase7/stats/inputs.json",
+  "copy_sha256": "f9ea77a05fd9da72a0769fb951da497d4e6a1b55780359fbc67ece05af69a087",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/stats/mechanisms.json",
+  "source_sha256": "445e9e644609a12938b748062509b4387de814a669443060c0c7fb9f5b98f30d",
+  "copy": "Results/phase7/stats/mechanisms.json",
+  "copy_sha256": "445e9e644609a12938b748062509b4387de814a669443060c0c7fb9f5b98f30d",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/stats/primary.json",
+  "source_sha256": "5946edfb564394846987500f093b33ec6c8230f02ffc89400b4c735a52906b7e",
+  "copy": "Results/phase7/stats/primary.json",
+  "copy_sha256": "5946edfb564394846987500f093b33ec6c8230f02ffc89400b4c735a52906b7e",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/stats/reconciliation.json",
+  "source_sha256": "c941db9e39311f13a72d5e5021120ee8ca6d26af220c8b54fc525db78f167e2e",
+  "copy": "Results/phase7/stats/reconciliation.json",
+  "copy_sha256": "c941db9e39311f13a72d5e5021120ee8ca6d26af220c8b54fc525db78f167e2e",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/stats/reference_panel.json",
+  "source_sha256": "ef3851bf46ca788775bb5104f34a2a4a050950098d1b7f2ed84254df1c379d90",
+  "copy": "Results/phase7/stats/reference_panel.json",
+  "copy_sha256": "ef3851bf46ca788775bb5104f34a2a4a050950098d1b7f2ed84254df1c379d90",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/stats/test_tolerance_check.json",
+  "source_sha256": "b7d99587ce5c719c92c5b7b2dd8e3b5e96a3df41fa2601a6d7aaa7a33cbf0400",
+  "copy": "Results/phase7/stats/test_tolerance_check.json",
+  "copy_sha256": "b7d99587ce5c719c92c5b7b2dd8e3b5e96a3df41fa2601a6d7aaa7a33cbf0400",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T103601468441Z_phase7_analysis_d3c6f6/stats/validation_tier.json",
+  "source_sha256": "1ff6406d3bb4c996225f45ddeb0914d6a427d1a098f07f2315101a61d0cbd5c4",
+  "copy": "Results/phase7/stats/validation_tier.json",
+  "copy_sha256": "1ff6406d3bb4c996225f45ddeb0914d6a427d1a098f07f2315101a61d0cbd5c4",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_allocations.pdf",
+  "source_sha256": "97e9e03bc99ae12523a63fc8131474dbd95156467faccd437b2f826e8aede594",
+  "copy": "Results/phase7/figures/p7_allocations.pdf",
+  "copy_sha256": "97e9e03bc99ae12523a63fc8131474dbd95156467faccd437b2f826e8aede594",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_allocations.png",
+  "source_sha256": "2da7a5c05f0a8193290870ba06fc6e9fd0a45c31a075e9102191f7256207036e",
+  "copy": "Results/phase7/figures/p7_allocations.png",
+  "copy_sha256": "2da7a5c05f0a8193290870ba06fc6e9fd0a45c31a075e9102191f7256207036e",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_allocations.svg",
+  "source_sha256": "46654916edb42c9a7e7cfee349b93485f0a3543877d02244163b50b111a2b2e0",
+  "copy": "Results/phase7/figures/p7_allocations.svg",
+  "copy_sha256": "46654916edb42c9a7e7cfee349b93485f0a3543877d02244163b50b111a2b2e0",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_allocations_data.csv",
+  "source_sha256": "c03b394e428e81c90e1414af3a4123917636d7ce811804bc53789cf3558d6d8f",
+  "copy": "Results/phase7/figures/p7_allocations_data.csv",
+  "copy_sha256": "c03b394e428e81c90e1414af3a4123917636d7ce811804bc53789cf3558d6d8f",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_attacks.pdf",
+  "source_sha256": "97e5f9bb07f60e4e838157bee672200f9d75a21bb83bb45cfe984a96f9677c8a",
+  "copy": "Results/phase7/figures/p7_attacks.pdf",
+  "copy_sha256": "97e5f9bb07f60e4e838157bee672200f9d75a21bb83bb45cfe984a96f9677c8a",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_attacks.png",
+  "source_sha256": "a84476793e1501e46dd966891c8c59ed46a1f09a6f94db370eccecd3ea6712be",
+  "copy": "Results/phase7/figures/p7_attacks.png",
+  "copy_sha256": "a84476793e1501e46dd966891c8c59ed46a1f09a6f94db370eccecd3ea6712be",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_attacks.svg",
+  "source_sha256": "bdbcece6fa23f20ce076c91fb3475956bd8a11298c700a4271f66bf3133a9620",
+  "copy": "Results/phase7/figures/p7_attacks.svg",
+  "copy_sha256": "bdbcece6fa23f20ce076c91fb3475956bd8a11298c700a4271f66bf3133a9620",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_attacks_data.csv",
+  "source_sha256": "54b0d4c12920e9a26517e89dc73454e340072068bd416b4883fcd7a5e9fb9422",
+  "copy": "Results/phase7/figures/p7_attacks_data.csv",
+  "copy_sha256": "54b0d4c12920e9a26517e89dc73454e340072068bd416b4883fcd7a5e9fb9422",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_budget_saturation.pdf",
+  "source_sha256": "a1bfa1fca83f3c3ade13623c61bef7e4dc16281da7e535d478c03a358cbcd49f",
+  "copy": "Results/phase7/figures/p7_budget_saturation.pdf",
+  "copy_sha256": "a1bfa1fca83f3c3ade13623c61bef7e4dc16281da7e535d478c03a358cbcd49f",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_budget_saturation.png",
+  "source_sha256": "01f5c6fd76a442de7e588ba3c65d169154977c0f6eb1b331b5f924804640b1c1",
+  "copy": "Results/phase7/figures/p7_budget_saturation.png",
+  "copy_sha256": "01f5c6fd76a442de7e588ba3c65d169154977c0f6eb1b331b5f924804640b1c1",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_budget_saturation.svg",
+  "source_sha256": "634ca60a5365b82d9411bb1ec4e0449e0fc3655db9e8a31e85683561c7331ee2",
+  "copy": "Results/phase7/figures/p7_budget_saturation.svg",
+  "copy_sha256": "634ca60a5365b82d9411bb1ec4e0449e0fc3655db9e8a31e85683561c7331ee2",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_budget_saturation_data.csv",
+  "source_sha256": "96e877a5c87744667d09a5b2aacb92173b88e270873da2ec3c9228f32f3440d2",
+  "copy": "Results/phase7/figures/p7_budget_saturation_data.csv",
+  "copy_sha256": "96e877a5c87744667d09a5b2aacb92173b88e270873da2ec3c9228f32f3440d2",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_claim_sensitivity.pdf",
+  "source_sha256": "063231eae9cc4be8bd3e978c6d1b5f5b9c7202feab5ca47815cc821cf19b7b8c",
+  "copy": "Results/phase7/figures/p7_claim_sensitivity.pdf",
+  "copy_sha256": "063231eae9cc4be8bd3e978c6d1b5f5b9c7202feab5ca47815cc821cf19b7b8c",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_claim_sensitivity.png",
+  "source_sha256": "0a1e5c220ff8869a052353cd76fc66ee811013d26131ee11246e2a773c0076d3",
+  "copy": "Results/phase7/figures/p7_claim_sensitivity.png",
+  "copy_sha256": "0a1e5c220ff8869a052353cd76fc66ee811013d26131ee11246e2a773c0076d3",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_claim_sensitivity.svg",
+  "source_sha256": "0ccf3222c67355967bca94de62891b5a2a8300230f9ffcac98e07364a8e226da",
+  "copy": "Results/phase7/figures/p7_claim_sensitivity.svg",
+  "copy_sha256": "0ccf3222c67355967bca94de62891b5a2a8300230f9ffcac98e07364a8e226da",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_claim_sensitivity_data.csv",
+  "source_sha256": "603721a8eb956d3bc3697dba6808adf224014f0f9681d7fd93d3c29f41cdf49c",
+  "copy": "Results/phase7/figures/p7_claim_sensitivity_data.csv",
+  "copy_sha256": "603721a8eb956d3bc3697dba6808adf224014f0f9681d7fd93d3c29f41cdf49c",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_count_rotation.pdf",
+  "source_sha256": "7c48d5f128bc97a6c1fc719e5759b263304f9a97e5181262440a9845a7fb16e9",
+  "copy": "Results/phase7/figures/p7_count_rotation.pdf",
+  "copy_sha256": "7c48d5f128bc97a6c1fc719e5759b263304f9a97e5181262440a9845a7fb16e9",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_count_rotation.png",
+  "source_sha256": "6db8d9f02f42a105be1d105ffbe8f5bd8fb06d8d43267f5778ecb7fabfe1d36a",
+  "copy": "Results/phase7/figures/p7_count_rotation.png",
+  "copy_sha256": "6db8d9f02f42a105be1d105ffbe8f5bd8fb06d8d43267f5778ecb7fabfe1d36a",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_count_rotation.svg",
+  "source_sha256": "4a27cb443ffc362617f78597e3ee7248b9dfb02468a33c4424fe6daf0d804ccb",
+  "copy": "Results/phase7/figures/p7_count_rotation.svg",
+  "copy_sha256": "4a27cb443ffc362617f78597e3ee7248b9dfb02468a33c4424fe6daf0d804ccb",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_count_rotation_data.csv",
+  "source_sha256": "c1f1525b96947d6467507772238ee7489da65265ac1090135dc3ae6cde439fb6",
+  "copy": "Results/phase7/figures/p7_count_rotation_data.csv",
+  "copy_sha256": "c1f1525b96947d6467507772238ee7489da65265ac1090135dc3ae6cde439fb6",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_covered_uncovered.pdf",
+  "source_sha256": "12d9611f4296e05113a326c8e429fa93a1dc53939711b42a86881ee452a83272",
+  "copy": "Results/phase7/figures/p7_covered_uncovered.pdf",
+  "copy_sha256": "12d9611f4296e05113a326c8e429fa93a1dc53939711b42a86881ee452a83272",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_covered_uncovered.png",
+  "source_sha256": "d0b0edfa685c893139e4dcaf4a1bc1f391d7decaee36c0b8403d287c3d38e602",
+  "copy": "Results/phase7/figures/p7_covered_uncovered.png",
+  "copy_sha256": "d0b0edfa685c893139e4dcaf4a1bc1f391d7decaee36c0b8403d287c3d38e602",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_covered_uncovered.svg",
+  "source_sha256": "f75d31beef0ad3c08d0c17342ba04c7985fa230c145ad01d0d1e2a7b55f7e48b",
+  "copy": "Results/phase7/figures/p7_covered_uncovered.svg",
+  "copy_sha256": "f75d31beef0ad3c08d0c17342ba04c7985fa230c145ad01d0d1e2a7b55f7e48b",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_covered_uncovered_data.csv",
+  "source_sha256": "314488887c9233f593c869967308d7aec5d12ad89a20c46d9e70d38f85678955",
+  "copy": "Results/phase7/figures/p7_covered_uncovered_data.csv",
+  "copy_sha256": "314488887c9233f593c869967308d7aec5d12ad89a20c46d9e70d38f85678955",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_forgetting_retention.pdf",
+  "source_sha256": "5da1023500b9d6176342beb4c88c2097d4d427ab6d846ad0085a8c8b5c714f98",
+  "copy": "Results/phase7/figures/p7_forgetting_retention.pdf",
+  "copy_sha256": "5da1023500b9d6176342beb4c88c2097d4d427ab6d846ad0085a8c8b5c714f98",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_forgetting_retention.png",
+  "source_sha256": "da291b1706138b8c7f2f92e1fe3f8deeb4e9486f41c43299a8de87293a58b9ef",
+  "copy": "Results/phase7/figures/p7_forgetting_retention.png",
+  "copy_sha256": "da291b1706138b8c7f2f92e1fe3f8deeb4e9486f41c43299a8de87293a58b9ef",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_forgetting_retention.svg",
+  "source_sha256": "45667f22cc835003a79781b537779d944b019fbca517db78908f74fac6d0c73f",
+  "copy": "Results/phase7/figures/p7_forgetting_retention.svg",
+  "copy_sha256": "45667f22cc835003a79781b537779d944b019fbca517db78908f74fac6d0c73f",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_forgetting_retention_data.csv",
+  "source_sha256": "3824539e579c65cc8e089f19acc3c7d48d7fe0ec1987805946044e373d3fac98",
+  "copy": "Results/phase7/figures/p7_forgetting_retention_data.csv",
+  "copy_sha256": "3824539e579c65cc8e089f19acc3c7d48d7fe0ec1987805946044e373d3fac98",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_paired_differences.pdf",
+  "source_sha256": "0f68e66afe86b7ec1be6d0918edc5609b9f7fa8741bdf8dd00e7ed0379279697",
+  "copy": "Results/phase7/figures/p7_paired_differences.pdf",
+  "copy_sha256": "0f68e66afe86b7ec1be6d0918edc5609b9f7fa8741bdf8dd00e7ed0379279697",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_paired_differences.png",
+  "source_sha256": "6c852596a1e6fb193231ee43ccfa6cc14cbbc2cc86a583e5a05c471f383e52de",
+  "copy": "Results/phase7/figures/p7_paired_differences.png",
+  "copy_sha256": "6c852596a1e6fb193231ee43ccfa6cc14cbbc2cc86a583e5a05c471f383e52de",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_paired_differences.svg",
+  "source_sha256": "9cffe10d0b61038ca964cd40472cf0df08e8b01bae5fe5b48560278a05479cf8",
+  "copy": "Results/phase7/figures/p7_paired_differences.svg",
+  "copy_sha256": "9cffe10d0b61038ca964cd40472cf0df08e8b01bae5fe5b48560278a05479cf8",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_paired_differences_data.csv",
+  "source_sha256": "34319b51dec6c2ca8a1f4b6419090dd2269fbd8bf151642307d48771036e329f",
+  "copy": "Results/phase7/figures/p7_paired_differences_data.csv",
+  "copy_sha256": "34319b51dec6c2ca8a1f4b6419090dd2269fbd8bf151642307d48771036e329f",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_proxy_vs_real.pdf",
+  "source_sha256": "bc3860c00ca71f85a3e4e16b55cfc3b15a7e4197d57492819270d1a12b486fc1",
+  "copy": "Results/phase7/figures/p7_proxy_vs_real.pdf",
+  "copy_sha256": "bc3860c00ca71f85a3e4e16b55cfc3b15a7e4197d57492819270d1a12b486fc1",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_proxy_vs_real.png",
+  "source_sha256": "451d3a39772ea6ab06cbbe83599ffa77adb1ff016cc46f3f96dd291c646f837b",
+  "copy": "Results/phase7/figures/p7_proxy_vs_real.png",
+  "copy_sha256": "451d3a39772ea6ab06cbbe83599ffa77adb1ff016cc46f3f96dd291c646f837b",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_proxy_vs_real.svg",
+  "source_sha256": "8297e65416ceff4cd7a5f2b31b3ed36804607170c47e1e79c07feeae99931893",
+  "copy": "Results/phase7/figures/p7_proxy_vs_real.svg",
+  "copy_sha256": "8297e65416ceff4cd7a5f2b31b3ed36804607170c47e1e79c07feeae99931893",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_proxy_vs_real_data.csv",
+  "source_sha256": "f4fe46c99627f87b3e0a32fb3c039cb3c8913d7a8d580fab7c71335562530423",
+  "copy": "Results/phase7/figures/p7_proxy_vs_real_data.csv",
+  "copy_sha256": "f4fe46c99627f87b3e0a32fb3c039cb3c8913d7a8d580fab7c71335562530423",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_runtime_vram.pdf",
+  "source_sha256": "645030bb581d1dba36f4ac8718af1169f4796ab39f353834bb24151b72607819",
+  "copy": "Results/phase7/figures/p7_runtime_vram.pdf",
+  "copy_sha256": "645030bb581d1dba36f4ac8718af1169f4796ab39f353834bb24151b72607819",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_runtime_vram.png",
+  "source_sha256": "94566870c09360b7fe469410df2df15a996a90ab80fa435283940afb9d81580f",
+  "copy": "Results/phase7/figures/p7_runtime_vram.png",
+  "copy_sha256": "94566870c09360b7fe469410df2df15a996a90ab80fa435283940afb9d81580f",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_runtime_vram.svg",
+  "source_sha256": "66678e5535f11ca8527ddc7f3310785993f7cbed98ee931562b71ce741ac2ccc",
+  "copy": "Results/phase7/figures/p7_runtime_vram.svg",
+  "copy_sha256": "66678e5535f11ca8527ddc7f3310785993f7cbed98ee931562b71ce741ac2ccc",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_runtime_vram_data.csv",
+  "source_sha256": "1daeb1aae0cf72a3d6bfda6f17ef62070fb00bf6a7cbf0d07004bddb7aef3193",
+  "copy": "Results/phase7/figures/p7_runtime_vram_data.csv",
+  "copy_sha256": "1daeb1aae0cf72a3d6bfda6f17ef62070fb00bf6a7cbf0d07004bddb7aef3193",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_shared_shift.pdf",
+  "source_sha256": "ac82c1fa75d395e680c27ad616095d2a3ccc7896ca165f039b8040dc1fc83dc6",
+  "copy": "Results/phase7/figures/p7_shared_shift.pdf",
+  "copy_sha256": "ac82c1fa75d395e680c27ad616095d2a3ccc7896ca165f039b8040dc1fc83dc6",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_shared_shift.png",
+  "source_sha256": "c92be48f7ad9bc7842cc131bf9c251ddc788c0f25f905ff6a8e804fdc12eb68e",
+  "copy": "Results/phase7/figures/p7_shared_shift.png",
+  "copy_sha256": "c92be48f7ad9bc7842cc131bf9c251ddc788c0f25f905ff6a8e804fdc12eb68e",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_shared_shift.svg",
+  "source_sha256": "f309772b5d8f9bb077e8850551fb2a825d67483861dd148b7bca091f86cd1b2d",
+  "copy": "Results/phase7/figures/p7_shared_shift.svg",
+  "copy_sha256": "f309772b5d8f9bb077e8850551fb2a825d67483861dd148b7bca091f86cd1b2d",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_shared_shift_data.csv",
+  "source_sha256": "60b60c68694cd4cd98f55071d96ac6297a5826ef46396cc60b1143fdceef7701",
+  "copy": "Results/phase7/figures/p7_shared_shift_data.csv",
+  "copy_sha256": "60b60c68694cd4cd98f55071d96ac6297a5826ef46396cc60b1143fdceef7701",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_zero_loss_and_trajectories.pdf",
+  "source_sha256": "54d6ce16ad6ee0d70f717f5d367c01443b1a50d55f8321c812bfd16453cd7584",
+  "copy": "Results/phase7/figures/p7_zero_loss_and_trajectories.pdf",
+  "copy_sha256": "54d6ce16ad6ee0d70f717f5d367c01443b1a50d55f8321c812bfd16453cd7584",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_zero_loss_and_trajectories.png",
+  "source_sha256": "d17d378d8ae011a8b2269813da9cccee3108fda768756ae1328541d167689160",
+  "copy": "Results/phase7/figures/p7_zero_loss_and_trajectories.png",
+  "copy_sha256": "d17d378d8ae011a8b2269813da9cccee3108fda768756ae1328541d167689160",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_zero_loss_and_trajectories.svg",
+  "source_sha256": "bbe266f78c8ae24e754bda72fcedd65161bce412d91530fa923e60118e0107d1",
+  "copy": "Results/phase7/figures/p7_zero_loss_and_trajectories.svg",
+  "copy_sha256": "bbe266f78c8ae24e754bda72fcedd65161bce412d91530fa923e60118e0107d1",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/plots/p7_zero_loss_and_trajectories_data.csv",
+  "source_sha256": "be9ab5ccd55a1ca1075d78a59b56f4306d9a36129f20219b370d019574e456fc",
+  "copy": "Results/phase7/figures/p7_zero_loss_and_trajectories_data.csv",
+  "copy_sha256": "be9ab5ccd55a1ca1075d78a59b56f4306d9a36129f20219b370d019574e456fc",
+  "note": ""
+ },
+ {
+  "source": "Runs/phase7_analysis/20261120T115627262701Z_phase7_figures_ba5729/figure_index.json",
+  "source_sha256": "e471d666ea51074d94401b6069b97a6b2aab847bb85ce72433be2c73889030c6",
+  "copy": "Results/phase7/figures/figure_index.json",
+  "copy_sha256": "e471d666ea51074d94401b6069b97a6b2aab847bb85ce72433be2c73889030c6",
+  "note": ""
+ },
+ {
+  "source": "Project_Guides/results_report.md",
+  "source_sha256": "08e31fd8e5212a59ea79acb385c6538dc6bb93c43a61f37d85d4afd06aa22ebf",
+  "copy": "Docs/results_report.md",
+  "copy_sha256": "dbe05ca1ad251231804f9f2f74b0b0913945a8cae1f110bf0f69303f4597d428",
+  "note": "markdown copies carry a local-links header; results_report, phase07_deviations and figure captions were updated for deviation 10 after export"
+ },
+ {
+  "source": "Project_Guides/publishability_assessment.md",
+  "source_sha256": "aac29c770a1016dc2a589aabd63692b8e6d0f36390a796f8af1063adafe15a23",
+  "copy": "Docs/publishability_assessment.md",
+  "copy_sha256": "6e775c264dc31c1743e6e69b1c1df9b242f84e90d5fb450d4254e14e934ea0d7",
+  "note": "markdown copies carry a local-links header; results_report, phase07_deviations and figure captions were updated for deviation 10 after export"
+ },
+ {
+  "source": "Project_Guides/phase06_deviations.md",
+  "source_sha256": "eab808feb3fb3e7208f0c87c9cc473dd036d74a612da92f0d135e52db7284c72",
+  "copy": "Docs/phase06_deviations.md",
+  "copy_sha256": "bb5d545e4ba44c073a3a00a2571e1756a7654fce626f844fa5ea497efc4997d6",
+  "note": "markdown copies carry a local-links header; results_report, phase07_deviations and figure captions were updated for deviation 10 after export"
+ },
+ {
+  "source": "Project_Guides/phase07_deviations.md",
+  "source_sha256": "0a064369bf5ff2d60fadaf92e2ddfb209d7d4ab2b936ed6bfa72903c20953e39",
+  "copy": "Docs/phase07_deviations.md",
+  "copy_sha256": "a347fac70c2e51bb141289fe653a84516a55036e5b3f2e04df0778d699a6bb84",
+  "note": "markdown copies carry a local-links header; results_report, phase07_deviations and figure captions were updated for deviation 10 after export"
+ },
+ {
+  "source": "Project_Guides/phase07_figure_captions.md",
+  "source_sha256": "814001c82d8b5742fe3cdb71dc8cfc429cbf10e29893ccf8e9de5dc50af3f956",
+  "copy": "Docs/phase07_figure_captions.md",
+  "copy_sha256": "4aecbe46ed55655213f9b91c4ea80862c09867a8e58a7cdb966542da7c06021c",
+  "note": "markdown copies carry a local-links header; results_report, phase07_deviations and figure captions were updated for deviation 10 after export"
+ },
+ {
+  "source": "Project_Guides/claims_to_evidence.csv",
+  "source_sha256": "a43df955850b3d1fb2c0b3529ceb6906a46280aa6041c9661e95a3373ca0ba4f",
+  "copy": "Docs/claims_to_evidence.csv",
+  "copy_sha256": "a43df955850b3d1fb2c0b3529ceb6906a46280aa6041c9661e95a3373ca0ba4f",
+  "note": ""
+ },
+ {
+  "source": "Project_Guides/phase07_analysis_plan.json",
+  "source_sha256": "ef8949daf29da8c572833913eb789059ba86fd372519558b189f16242bf07575",
+  "copy": "Docs/phase07_analysis_plan.json",
+  "copy_sha256": "ef8949daf29da8c572833913eb789059ba86fd372519558b189f16242bf07575",
+  "note": ""
+ },
+ {
+  "source": "Project_Guides/phase07_plan_lock.json",
+  "source_sha256": "6a3c0233d1455e544f1b5cf7dc06d8de1ecb28537fc94f6b6b37bf14e6633ffd",
+  "copy": "Docs/phase07_plan_lock.json",
+  "copy_sha256": "6a3c0233d1455e544f1b5cf7dc06d8de1ecb28537fc94f6b6b37bf14e6633ffd",
+  "note": ""
+ },
+ {
+  "source": "Project_Guides/frozen_method_spec.json",
+  "source_sha256": "05ef1bd4094dc30e676b83585cff9ce065d1418c561e604e30a0f78694292a67",
+  "copy": "Docs/frozen_method_spec.json",
+  "copy_sha256": "05ef1bd4094dc30e676b83585cff9ce065d1418c561e604e30a0f78694292a67",
+  "note": ""
+ }
+]

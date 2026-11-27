@@ -51,3 +51,10 @@ Project_Core/tests/test_slr.py
 Project_Core/configs/phase6_main.json
 Project_Core/configs/phase6_main_reserve1p5.json
 Project_Core/configs/phase6_attack_reruns.json
+
+# Assignment 3 paper kit: group names and roll numbers, course brief, draft prose
+Technical_Research_Paper/
+
+# demo dashboard local cache
+Project_Core/dashboard/.cache/
+Project_Core/dashboard/team.local.json

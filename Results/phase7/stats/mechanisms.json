@@ -1,0 +1,51 @@
+{
+ "covered_uncovered_real_B25": {
+  "n_cells": 40,
+  "covered_minus_uncovered_mean": 0.004937517382783264,
+  "ci95": [
+   -0.00034146843684346623,
+   0.010649462483355021
+  ],
+  "uncovered_mean": 0.034508391152521745,
+  "covered_mean": 0.03944590853530501
+ },
+ "zero_loss": {
+  "4": {
+   "runs": 276,
+   "mean_fraction": 0.8876274154589372,
+   "runs_with_any_zero_loss": 276
+  },
+  "8": {
+   "runs": 356,
+   "mean_fraction": 0.0,
+   "runs_with_any_zero_loss": 0
+  },
+  "16": {
+   "runs": 292,
+   "mean_fraction": 0.0,
+   "runs_with_any_zero_loss": 0
+  }
+ },
+ "shared_shift_means": {
+  "no_repair": {
+   "centroid_cosine_mean": 0.8025311360172197,
+   "shared_share": 0.7072141976917491,
+   "mean_displacement_norm": 0.5273904508235407
+  },
+  "real_B25": {
+   "centroid_cosine_mean": 0.9648673161864281,
+   "shared_share": 0.38729587495326995,
+   "mean_displacement_norm": 0.197883134894073
+  },
+  "proxy_P25": {
+   "centroid_cosine_mean": 0.9560602667719819,
+   "shared_share": 0.421583813636802,
+   "mean_displacement_norm": 0.21898767681315887
+  },
+  "uniform_B3R": {
+   "centroid_cosine_mean": 0.9651679426431656,
+   "shared_share": 0.3260075207799673,
+   "mean_displacement_norm": 0.17269917353987693
+  }
+ }
+}

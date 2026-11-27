@@ -1,0 +1,10 @@
+{
+ "seal_agreement": "291/291",
+ "near_ties_0.001": 3,
+ "cell_arms_with_2plus_feasible": 197,
+ "selection_changes": {
+  "extended_queries": 71,
+  "centered": 48
+ },
+ "selection_cell_arms": 291
+}

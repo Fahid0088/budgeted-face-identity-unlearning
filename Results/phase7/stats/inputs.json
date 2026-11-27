@@ -1,0 +1,13 @@
+{
+ "plan_sha256": "ef8949daf29da8c572833913eb789059ba86fd372519558b189f16242bf07575",
+ "manifest_sha256": "c74906ed163beb7f536bff8acdebe51973adedcdb8388679e4356a3b1f84e03e",
+ "script_sha256": {
+  "Project_Core/scripts/analyze_phase7.py": "74d681af743170c43a22e773283ee252fe9d68a36e5de587fb3129b32abb4564",
+  "Project_Core/scripts/analyze_phase6.py": "ff46362e911fb275fd7fd704aaf469d0bc5d4f903e5aea458e43c6611db28479",
+  "Project_Core/scripts/analyze_phase5.py": "c2b4efe01e476151501ed6ac9e2224026f4c445514f7d11b5de6d058b6751b4d",
+  "Project_Core/src/face_unlearning/phase7_stats.py": "1c55ffe83c204a4bb2df0278ac74a91622509870f387ec20036cfa0f5d5297e3"
+ },
+ "inputs_checked": 21,
+ "inputs_matching": 21,
+ "mismatches": []
+}

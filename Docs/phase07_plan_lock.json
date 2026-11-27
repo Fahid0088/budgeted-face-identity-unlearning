@@ -1,0 +1,6 @@
+{
+ "plan": "Project_Guides/phase07_analysis_plan.json",
+ "sha256": "ef8949daf29da8c572833913eb789059ba86fd372519558b189f16242bf07575",
+ "locked_utc": "2026-11-20T10:28:28.202523+00:00",
+ "note": "Locked before any Phase 7 statistic was computed. analyze_phase7.py refuses to run if the plan hash differs."
+}

@@ -1,0 +1,6 @@
+left,right,n_cells,n_pairs,mean,lower_bound,matched,h_d_rule_gain_ge_0.005,label
+damage_count_B3R,count_only_B3R,12,11,-0.001024958462535303,-0.003886183289391126,10,False,"exploratory, H_D negative"
+damage_count_B3R,shuffled_damage_B3R,12,11,0.00041428314934522823,-0.0008769807289590682,10,False,"exploratory, H_D negative"
+damage_count_B3R,uniform_B3R,12,11,0.0005526835239849749,-0.00039247699357678666,8,False,"exploratory, H_D negative"
+count_only_B3R,uniform_B3R,12,11,0.0015776419865202779,-0.0007058811333392554,10,False,"exploratory, H_D negative"
+shuffled_damage_B3R,uniform_B3R,12,11,0.00013840037463974664,-0.0010916548788320103,9,False,"exploratory, H_D negative"

@@ -1,0 +1,93 @@
+{
+ "phase": 7,
+ "written": "2026-11-20",
+ "status": "saved before any Phase 7 statistic was computed; locked by sha256 in Project_Guides/phase07_plan_lock.json",
+ "derived_from": {
+  "spec": "Project_Guides/frozen_method_spec.json (frozen 2026-11-02, before any Phase 6 run)",
+  "frozen_claim_code": "Project_Core/scripts/analyze_phase6.py (missing-as-unmatched rule decided 2026-11-14, before the test read)",
+  "phase6_release": "Runs/phase6_test_release/20261119T175658440747Z_release"
+ },
+ "timing_disclosure": "The Phase 6 test release (2026-11-19) already computed the frozen claims C1-C4 and their outcomes are known (handoffs/phase_06.md). This plan does not re-decide them. Primary verdicts are the frozen Phase 6 verdicts, recomputed here only to check that they reproduce byte-for-byte from test_endpoints.csv. Everything added in this plan (grouping into three endpoints, gatekeeping order, Holm across strata, hierarchical bootstrap, sign-flip test, missing-cell and near-tie sensitivity) is chosen with knowledge of the Phase 6 outcomes. It is labelled sensitivity or exploratory, and is reported whether it agrees with the frozen verdict or not. No added analysis can turn a frozen fail into a pass.",
+ "evidence_tiers": {
+  "primary": "51 Phase 6 primary cells (new P6 targets on s42/s123/s2026, registry repetition 02 on s42, rot1, rot2, balanced originals); sealed test, read once",
+  "comparator": "12 comparator cells for the H_D negative (damage_count, count_only, shuffled_damage B3R), sealed test",
+  "development": "Phase 5, seed 42, repetitions 00 and 01; validation only, never pooled into a primary estimate; their test split was never read for contribution arms and is not read now",
+  "secondary": "none; K5, K10 bridge, budget ladder and proxy-draw repeats were cut before outcomes (phase06_design.json)"
+ },
+ "unit": "Target identity on one original model (one primary cell). Queries within a request are not independent. Retained identities overlap across requests and are not counted as new samples. Per-identity or per-query rows are never used as bootstrap units.",
+ "primary_endpoints": {
+  "order": ["E1", "E2", "E3"],
+  "E1": {
+   "name": "Repair gain (frozen C1)",
+   "comparison": "real_B25 - no_repair and proxy_P25 - no_repair, test raw retained macro mAP",
+   "direction": "higher is better",
+   "rule": "both arms: one-sided 95% lower bound of the mean paired gain >= +0.01 (intersection-union, no alpha split)",
+   "smallest_effect_of_interest": 0.01
+  },
+  "E2": {
+   "name": "Small real anchors non-inferior to uniform B3R at matched forgetting (frozen C2 with the C4 guard)",
+   "comparison": "real_B25 - uniform_B3R, test raw retained macro mAP",
+   "direction": "non-inferiority, margin -0.01",
+   "rule": "lower bound > -0.01 AND matched pairs / all cells >= 2/3 (missing = unmatched) AND C4 for real_B25: upper bound of (real_B25 - uniform_B3R) extended forgotten mAP <= +0.05 in raw and centered views",
+   "matching": "frozen pairwise_match on test raw 4-query metrics: |dmAP| <= 0.05, |dRank-1| <= 0.25, |dcompactness| <= 0.10",
+   "margin_source": "frozen_method_spec C2 and C4"
+  },
+  "E3": {
+   "name": "Proxy anchors non-inferior with zero retained images (frozen C3 with the C4 guard)",
+   "comparison": "proxy_P25 - real_B25 and proxy_P25 - uniform_B3R, test raw retained macro mAP",
+   "direction": "non-inferiority, margin -0.01 against each",
+   "rule": "both contrasts pass the C2-style rule AND C4 for proxy_P25 in raw and centered views",
+   "margin_source": "frozen_method_spec C3 and C4"
+  },
+  "not_primary": {
+   "count_aware_forgetting": "H_A failed in Phase 5 and is excluded from the frozen method; no endpoint",
+   "allocation_vs_count_only_and_shuffled": "H_D failed in Phase 5; damage arms are comparators for negative reporting only; exploratory, using the saved H_D rule (0.005 at matched forgetting)"
+  }
+ },
+ "statistics": {
+  "frozen_primary": "Paired difference per cell, mean over cells, one-sided 95% percentile bootstrap over cells, 10,000 resamples, seed 60606. Pooled and per stratum. A claim covers only the strata that pass.",
+  "multiplicity": {
+   "across_endpoints": "Fixed-sequence gatekeeping E1 -> E2 -> E3, each at one-sided alpha 0.05, pooled scope. An endpoint after the first failure is reported as exploratory, with its frozen-rule verdict shown.",
+   "across_strata": "Holm over the three strata within each endpoint as a sensitivity, using one-sided bootstrap bounds at the Holm-adjusted levels (alpha/3, alpha/2, alpha). The frozen spec has no stratum adjustment; the frozen per-stratum verdict stays primary and the Holm verdict is shown beside it.",
+   "everything_else": "exploratory, unadjusted, labelled as such"
+  },
+  "sensitivity": {
+   "hierarchical_bootstrap": "Resample original models with replacement (s42, s123, s2026, rot1, rot2, balanced; 6 units), then cells within each drawn model with replacement; paired within cell; 10,000 resamples, seed 70707. Limit: six models, three of which contribute only 3-4 cells, so between-model variance is poorly estimated.",
+   "sign_flip": "One-sided sign-flip test of H0: mean(d) <= margin (lower-bound claims) or mean(d) >= margin (upper-bound claims), on d - margin. Exact enumeration for n <= 20, else 200,000 random flips, seed 70708.",
+   "missing_cells": ["frozen: missing = unmatched", "available pairs only", "best case: missing counted as matched", "excluding the low stratum"],
+   "near_tie": ["bootstrap seed: frozen bound recomputed with seeds 1-50 to show how often a borderline verdict flips", "margin +/- 0.001", "validation gamma selection: cells where another feasible gamma is within 0.001 validation retained mAP of the selected one"],
+   "registry_only": "Only the 3 original-registry cells (K1_*_02_s42); descriptive, no inference",
+   "development": "Validation-tier paired contrasts on primary cells, shown beside the Phase 5 development values from frozen_method_spec (validation only). Never pooled into a test estimate.",
+   "views": "Every retained contrast also in the gallery-centered and cached-Original-gallery views and on the distractor gallery (extended retained mAP); absolute values and changes from Original",
+   "declared_selection_sensitivities": "The spec's extended-query and centered-view selection sensitivities are computed on validation only (how many selections change and the validation effect). Test values for alternatively selected endpoints were not released in Phase 6 and are not read now, to keep one test read per selected endpoint."
+  },
+  "achieved_forgetting": "For each selected endpoint, the frozen feasibility rule (vs the cell's no repair) is re-checked on test 4-query metrics and counted as tolerance failures; descriptive only."
+ },
+ "mechanisms_exploratory": [
+  "Zero-loss fraction of post-pilot updates against forget-set size n, with the attainability bound: zero hinge loss requires m <= 1/(n-1), i.e. n <= 6 at m = 0.2",
+  "Forgetting trajectories on validation (steps 20-500), raw and centered",
+  "Generalization of suppression to held-out images: 4-query versus extended-query forgotten mAP on test",
+  "Covered versus uncovered identities on validation: per-identity retained mAP change from no repair, anchored versus not, averaged within cell, paired over cells",
+  "Shared shift on released test embeddings: per-identity centroid cosine to Original, and the share of the per-identity centroid displacement explained by the common mean displacement",
+  "Count versus identity: retained change from Original by count group across original, rot1, rot2 and balanced splits; floor and ceiling; with and without distractors",
+  "Proxy validity within count groups (proxy_P25 - real_B25 by retained count group)",
+  "Allocations of the B3R arms by count group; pilot effect (uniform_B3R vs uniform_B3R_no_pilot); repair-induced recovery of the target (arm - no_repair forgotten mAP)",
+  "Attack results by method (Phase 6 attack tables)",
+  "Runtime and VRAM per arm"
+ ],
+ "figures": [
+  "zero-loss fraction by n with bound; forgetting trajectories",
+  "budget saturation: no repair, P25, B25, B3R per stratum",
+  "forgetting-retention, raw and centered (validation trajectories and test endpoints)",
+  "covered versus uncovered recovery",
+  "paired per-target differences for E1-E3 by stratum",
+  "count-rotation group plot",
+  "proxy versus real scatter",
+  "B3R allocations by count group",
+  "attacks by method",
+  "runtime and peak VRAM by arm"
+ ],
+ "figure_rules": "earth_ember_v1 palette only via face_unlearning.theme; Phase 6 method colours, markers and hatching (phase6_figures.ARMS); PNG 300 dpi, PDF, SVG; figure-data CSV beside each figure with run IDs. No t-SNE (optional, qualitative; not produced).",
+ "reference_panel": "Published Zakharov et al. tables from Project_Guides/published_reference, shown separately with non-comparability notes; never in the same table as local measurements.",
+ "outputs": "Runs/phase7_analysis/<stamp>_phase7_analysis_<id>/ (tables, stats, provenance) and Runs/phase7_analysis/<stamp>_phase7_figures_<id>/ (plots + figure data); results_report.md, claims_to_evidence.csv, figure captions, publishability_assessment.md in Project_Guides"
+}

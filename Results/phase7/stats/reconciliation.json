@@ -1,0 +1,38 @@
+{
+ "release_rows": 444,
+ "cells": 51,
+ "planned_cells": 51,
+ "arms_ok": {
+  "Original": 51,
+  "lu_weighted_B3R": 40,
+  "no_repair": 51,
+  "proxy_P25": 43,
+  "real_B25": 40,
+  "uniform_B3R": 40,
+  "uniform_B3R_no_pilot": 42,
+  "retrain": 51,
+  "count_only_B3R": 11,
+  "damage_count_B3R": 11,
+  "shuffled_damage_B3R": 11
+ },
+ "arms_missing": {
+  "lu_weighted_B3R": 11,
+  "proxy_P25": 8,
+  "real_B25": 11,
+  "uniform_B3R": 11,
+  "uniform_B3R_no_pilot": 9,
+  "count_only_B3R": 1,
+  "damage_count_B3R": 1,
+  "shuffled_damage_B3R": 1
+ },
+ "seal_selected": 238,
+ "seal_no_feasible": 53,
+ "manifest_completed_grid": 924,
+ "manifest_planned_grid": 924,
+ "validation_rows": 924,
+ "checks": {
+  "cells_equal_design": true,
+  "release_rows_equal_3x51_plus_seal": true,
+  "grid_complete": true
+ }
+}

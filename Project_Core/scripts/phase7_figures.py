@@ -140,8 +140,8 @@ def saturation(run, A):
                 data.append({"metric": metric, "stratum": g, "arm": arm, "n_cells": len(v), "mean": np.mean(v),
                              "ci95_low": lo, "ci95_high": hi, "original_mean": np.mean(orig)})
             if row == 0:
-                ax.set_title(f"{g.capitalize()} targets (n={'16' if g == 'high' else '8' if g == 'medium' else '4'})",
-                             fontsize=9)
+                ax.set_title(f"{g.capitalize()} targets (n={'16' if g == 'high' else '8' if g == 'medium' else '4'}; "
+                             "8 on balanced split)", fontsize=9)
             ax.set_xticks(range(4), xlab, fontsize=7)
         axes[row][0].set_ylabel(name + "\n(higher = better)", fontsize=8)
     axes[0][0].legend(fontsize=7, frameon=False, loc="lower right")

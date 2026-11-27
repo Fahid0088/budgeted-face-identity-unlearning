@@ -1,0 +1,48 @@
+claim,scope,tier,verdict,mean,bound,threshold,n_pairs,n_cells,matched,hierarchical_pass,sign_flip_pass,holm_pass,source
+C1_real_B25,pooled,"primary, sealed test",pass,0.03734068908891193,0.033960538173261334,0.01,40,51,,True,True,,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C1_real_B25,high,"primary, sealed test",pass,0.03872696859073705,0.03428440192736851,0.01,17,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C1_real_B25,medium,"primary, sealed test",pass,0.03477999085808161,0.029532245160544528,0.01,16,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C1_real_B25,low,"primary, sealed test",pass,0.03982703482637738,0.030238033969390225,0.01,7,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C1_proxy_P25,pooled,"primary, sealed test",pass,0.03610665571654777,0.03280685111958688,0.01,43,51,,True,True,,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C1_proxy_P25,high,"primary, sealed test",pass,0.038547906481090924,0.034635647848075476,0.01,17,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C1_proxy_P25,medium,"primary, sealed test",pass,0.03313406305990078,0.027561950551149666,0.01,17,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C1_proxy_P25,low,"primary, sealed test",pass,0.03711030151274392,0.02871777039407994,0.01,9,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C2_real_B25_vs_uniform_B3R,pooled,"primary, sealed test",fail,-0.006730396059503359,-0.009962148980545123,-0.01,38,51,31,False,False,,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C2_real_B25_vs_uniform_B3R,high,"primary, sealed test",fail,-0.012067773759068697,-0.014638429625893543,-0.01,17,17,16,False,False,False,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C2_real_B25_vs_uniform_B3R,medium,"primary, sealed test",pass,-0.0017967122581452402,-0.008479182640857591,-0.01,16,17,14,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C2_real_B25_vs_uniform_B3R,low,"primary, sealed test",fail,-0.004371100045327192,-0.008267544853445408,-0.01,5,17,1,False,False,False,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C3_proxy_P25_vs_real_B25,pooled,"primary, sealed test",fail,-0.00044031735653448647,-0.003079561078226058,-0.01,40,51,32,False,False,,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C3_proxy_P25_vs_real_B25,high,"primary, sealed test",pass,-0.00017906210964612658,-0.0015822109006145765,-0.01,17,17,13,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C3_proxy_P25_vs_real_B25,medium,"primary, sealed test",pass,-0.0012830747391378225,-0.007587235452323954,-0.01,16,17,16,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C3_proxy_P25_vs_real_B25,low,"primary, sealed test",fail,0.0008515082041156934,-0.002276113704831257,-0.01,7,17,3,False,False,False,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C3_proxy_P25_vs_uniform_B3R,pooled,"primary, sealed test",fail,-0.0064870151784999445,-0.008853403055609943,-0.01,40,51,30,False,False,,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C3_proxy_P25_vs_uniform_B3R,high,"primary, sealed test",fail,-0.012246835868714823,-0.014941662435754576,-0.01,17,17,15,False,False,False,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C3_proxy_P25_vs_uniform_B3R,medium,"primary, sealed test",pass,-0.0021093500248601693,-0.005698565145762188,-0.01,17,17,14,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C3_proxy_P25_vs_uniform_B3R,low,"primary, sealed test",fail,-0.0025709078248704795,-0.006712635136809031,-0.01,6,17,1,False,False,False,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_real_B25_raw,pooled,"primary, sealed test",pass,-0.009785464933806448,-0.0025024277724753565,0.05,38,51,,True,True,,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_real_B25_raw,high,"primary, sealed test",pass,-0.0007501714264061731,0.004600225087372748,0.05,17,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_real_B25_raw,medium,"primary, sealed test",pass,-0.019265628627096246,-0.005311529418305846,0.05,16,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_real_B25_raw,low,"primary, sealed test",pass,-0.010168939040440025,0.008612000632655109,0.05,5,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_real_B25_centered,pooled,"primary, sealed test",pass,-0.008365276883506413,0.00027371046096622155,0.05,38,51,,True,True,,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_real_B25_centered,high,"primary, sealed test",pass,0.006867615914136669,0.011368074687642673,0.05,17,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_real_B25_centered,medium,"primary, sealed test",pass,-0.026853972063338255,-0.010746662694282368,0.05,16,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_real_B25_centered,low,"primary, sealed test",pass,-0.000993287820030972,0.02085229026798701,0.05,5,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_proxy_P25_raw,pooled,"primary, sealed test",pass,-0.012846753341740947,-0.004480978848740323,0.05,40,51,,True,True,,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_proxy_P25_raw,high,"primary, sealed test",pass,-0.007623567045395352,0.003568990410606806,0.05,17,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_proxy_P25_raw,medium,"primary, sealed test",pass,-0.01596733316644568,-0.0009709479711782239,0.05,17,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_proxy_P25_raw,low,"primary, sealed test",pass,-0.018804138344723404,-0.004984777809124075,0.05,6,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_proxy_P25_centered,pooled,"primary, sealed test",pass,-0.016512701796212385,-0.00742685111738175,0.05,40,51,,True,True,,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_proxy_P25_centered,high,"primary, sealed test",pass,-0.0035391351898100237,0.00818332241371207,0.05,17,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_proxy_P25_centered,medium,"primary, sealed test",pass,-0.03040353853566457,-0.015731057497496183,0.05,17,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+C4_proxy_P25_centered,low,"primary, sealed test",pass,-0.013913769752571229,0.002865936402372274,0.05,6,17,,True,True,True,Runs/phase6_test_release/20261119T175658440747Z_release/claims.json; tables/claims_sensitivity.csv
+E1,pooled,primary endpoint (Phase 7 grouping),confirmed,,,,,,,,,,stats/primary.json
+E2,pooled,primary endpoint (Phase 7 grouping),fail,,,,,,,,,,stats/primary.json
+E3,pooled,primary endpoint (Phase 7 grouping),not confirmatory (gate closed),,,,,,,,,,stats/primary.json
+H_D damage_count_B3R vs count_only_B3R,comparator cells,"exploratory, sealed test",fail,-0.001024958462535303,-0.003886183289391126,0.005,11,,,,,,tables/h_d_comparators.csv
+H_D damage_count_B3R vs shuffled_damage_B3R,comparator cells,"exploratory, sealed test",fail,0.00041428314934522823,-0.0008769807289590682,0.005,11,,,,,,tables/h_d_comparators.csv
+H_D damage_count_B3R vs uniform_B3R,comparator cells,"exploratory, sealed test",fail,0.0005526835239849749,-0.00039247699357678666,0.005,11,,,,,,tables/h_d_comparators.csv
+H_D count_only_B3R vs uniform_B3R,comparator cells,"exploratory, sealed test",fail,0.0015776419865202779,-0.0007058811333392554,0.005,11,,,,,,tables/h_d_comparators.csv
+H_D shuffled_damage_B3R vs uniform_B3R,comparator cells,"exploratory, sealed test",fail,0.00013840037463974664,-0.0010916548788320103,0.005,11,,,,,,tables/h_d_comparators.csv
+retraining is not a forgetting reference,pooled,"control, test",descriptive,,,,,,,,,,tables/exploratory_contrasts.csv (retrain vs Original)
+shared repair mechanism (uncovered identities recover),pooled,"exploratory, validation",descriptive,0.004937517382783264,,,,,,,,,tables/covered_uncovered_validation.csv
+suppression vs attacks,attack subset (9 cells),exploratory,descriptive,,,,,,,,,,tables/attacks_by_method.csv
